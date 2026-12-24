@@ -1,0 +1,2584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROCKET MODZ v2.0 — Separate Admin Console</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <style>
+    :root {
+      --bg-deep: #090703;
+      --bg-navy: #140f05;
+      --bg-sidebar: rgba(14, 10, 4, 0.95);
+      --bg-card: rgba(24, 18, 8, 0.86);
+      --bg-field: #120d05;
+      --border: rgba(245, 158, 11, 0.18);
+      --border-strong: rgba(251, 191, 36, 0.45);
+      --text: #fffbeb;
+      --muted: #b8a378;
+      --dim: #7c6742;
+      --sky: #fbbf24;
+      --cyan: #f59e0b;
+      --blue: #b45309;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --mono: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; background: var(--bg-deep); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    body {
+      background:
+        radial-gradient(circle at 75% 18%, rgba(251, 191, 36, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 18% 85%, rgba(180, 83, 9, 0.14) 0%, transparent 48%),
+        linear-gradient(160deg, #080602 0%, #140e04 55%, #0b0803 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    #particleCanvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #040914; }
+    ::-webkit-scrollbar-thumb { background: #162947; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: #234374; }
+
+    /* ================= CYBER LOGIN GATE ================= */
+    #loginGate {
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 50% 22%, rgba(251, 191, 36, 0.22), transparent 55%),
+        rgba(3, 8, 17, 0.92);
+      backdrop-filter: blur(18px);
+    }
+    #loginGate.hidden { display: none; }
+
+    .login-card {
+      position: relative;
+      width: 100%;
+      max-width: 455px;
+      background: rgba(7, 15, 29, 0.95);
+      border: 1px solid rgba(245, 158, 11, 0.34);
+      border-radius: 20px;
+      padding: 28px 26px 24px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85), 0 0 60px rgba(251, 191, 36, 0.16);
+      overflow: hidden;
+    }
+    .login-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--sky), #60a5fa, transparent);
+    }
+
+    .login-brand { display: flex; align-items: center; gap: 15px; margin-bottom: 16px; }
+    .login-avatar-ring {
+      width: 54px; height: 54px; border-radius: 15px; padding: 2px;
+      background: linear-gradient(135deg, #38bdf8, #1d4ed8);
+      box-shadow: 0 0 26px rgba(251, 191, 36, 0.42); flex-shrink: 0;
+    }
+    .login-avatar-ring img { width: 100%; height: 100%; border-radius: 13px; object-fit: cover; display: block; }
+    .login-brand h1 { font-size: 20px; font-weight: 800; letter-spacing: 0.7px; }
+    .login-brand p { font-family: var(--mono); font-size: 11px; color: var(--cyan); margin-top: 3px; }
+
+    .login-terminal {
+      background: #030812;
+      border: 1px solid rgba(245, 158, 11, 0.18);
+      border-radius: 11px;
+      padding: 10px 13px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      line-height: 1.55;
+      margin-bottom: 16px;
+      color: #8fb3d9;
+    }
+    .login-terminal .ok { color: #34d399; }
+    .login-terminal .err { color: #f87171; }
+    .login-terminal .cmd { color: #38bdf8; }
+
+    .field-group { margin-bottom: 14px; }
+    .field-label {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; font-weight: 700; color: #93add1; margin-bottom: 6px;
+    }
+
+    .inp, select.inp {
+      width: 100%;
+      background: var(--bg-field);
+      border: 1px solid rgba(245, 158, 11, 0.18);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.16s, box-shadow 0.16s;
+    }
+    .inp:focus, select.inp:focus { border-color: var(--sky); box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.16); }
+    .inp[readonly] { font-family: var(--mono); font-size: 11.5px; color: #7dd3fc; background: rgba(5, 11, 22, 0.9); cursor: not-allowed; }
+    .inp-wrap { position: relative; display: flex; align-items: center; gap: 8px; }
+
+    .google-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      padding: 12px 16px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: linear-gradient(135deg, #ffffff 0%, #e8f1ff 100%);
+      color: #0b1426;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(251, 191, 36, 0.24);
+      transition: all 0.16s ease;
+    }
+    .google-btn:hover { transform: translateY(-1px); box-shadow: 0 14px 30px rgba(251, 191, 36, 0.36); }
+
+    .owner-hint {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      font-size: 12px;
+      color: #a9c7ea;
+      line-height: 1.5;
+    }
+
+    /* ================= BUTTONS ================= */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      border-radius: 10px; border: 1px solid transparent; padding: 10px 15px;
+      font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.16s ease;
+      white-space: nowrap; color: var(--text); background: #0d1a2e;
+    }
+    .btn-sky {
+      background: linear-gradient(135deg, #29b6f6 0%, #0284c7 100%);
+      color: #031120; font-weight: 800;
+      box-shadow: 0 6px 22px rgba(251, 191, 36, 0.34);
+    }
+    .btn-sky:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-ghost { background: rgba(11, 22, 41, 0.85); border-color: var(--border); color: #cfe4ff; }
+    .btn-ghost:hover { border-color: var(--border-strong); background: rgba(20, 38, 68, 0.9); }
+    .btn-danger { background: rgba(239, 68, 68, 0.14); border-color: rgba(239, 68, 68, 0.34); color: #fca5a5; }
+    .btn-danger:hover { background: rgba(239, 68, 68, 0.26); color: #fff; }
+    .btn-sm { padding: 7px 11px; font-size: 12px; border-radius: 8px; }
+    .btn-xs { padding: 5px 9px; font-size: 11px; border-radius: 7px; }
+    .btn[disabled] { opacity: 0.42; cursor: not-allowed; pointer-events: none; }
+
+    /* ================= APP SHELL ================= */
+    .shell { position: relative; z-index: 1; display: grid; grid-template-columns: 238px minmax(0, 1fr); min-height: 100vh; }
+
+    .sidebar {
+      position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column;
+      background: var(--bg-sidebar); border-right: 1px solid rgba(245, 158, 11, 0.12);
+      padding: 16px 12px 14px; overflow-y: auto;
+    }
+
+    .sb-brand {
+      display: flex; align-items: center; gap: 11px;
+      padding: 4px 6px 16px; border-bottom: 1px solid rgba(245, 158, 11, 0.1); margin-bottom: 14px;
+    }
+    .sb-brand img {
+      width: 36px; height: 36px; border-radius: 10px;
+      border: 1px solid rgba(245, 158, 11, 0.4); box-shadow: 0 0 16px rgba(251, 191, 36, 0.28); object-fit: cover;
+    }
+    .sb-brand-title { font-size: 13.5px; font-weight: 800; letter-spacing: 0.4px; }
+    .sb-brand-sub { font-family: var(--mono); font-size: 10.5px; color: var(--green); margin-top: 2px; }
+    .sb-brand-sub.off { color: var(--red); }
+
+    .sb-group-lbl { font-family: var(--mono); font-size: 10.5px; color: var(--dim); padding: 10px 10px 5px; letter-spacing: 0.4px; }
+    .sb-nav { display: flex; flex-direction: column; gap: 3px; }
+
+    .nav-btn {
+      display: flex; align-items: center; justify-content: space-between; gap: 9px;
+      width: 100%; padding: 9px 11px; border-radius: 9px; border: 1px solid transparent;
+      background: transparent; color: #8aa2c4; font-size: 13px; font-weight: 600;
+      cursor: pointer; text-align: left; transition: all 0.15s ease;
+    }
+    .nav-btn-l { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .nav-btn svg { width: 16px; height: 16px; flex-shrink: 0; opacity: 0.85; }
+    .nav-btn:hover { background: rgba(251, 191, 36, 0.08); color: #e2f1ff; }
+    .nav-btn.active {
+      background: linear-gradient(90deg, rgba(251, 191, 36, 0.2) 0%, rgba(251, 191, 36, 0.05) 100%);
+      border-color: rgba(245, 158, 11, 0.3); color: #fff; box-shadow: 0 4px 16px rgba(251, 191, 36, 0.12);
+    }
+    .nav-btn.active svg { color: var(--sky); opacity: 1; }
+
+    .nav-pill {
+      font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+      padding: 2px 7px; border-radius: 99px; background: rgba(251, 191, 36, 0.16); color: #7dd3fc;
+    }
+
+    .sb-bottom {
+      margin-top: auto; padding-top: 14px; border-top: 1px solid rgba(245, 158, 11, 0.1);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .sb-user { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .sb-avatar {
+      width: 30px; height: 30px; border-radius: 9px;
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 800; color: #fff; flex-shrink: 0;
+    }
+    .sb-uname { font-size: 12px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sb-urole { font-family: var(--mono); font-size: 10px; color: var(--cyan); }
+
+    /* ================= RIGHT WORKSPACE ================= */
+    .workspace { display: flex; flex-direction: column; min-width: 0; }
+    .topbar {
+      position: sticky; top: 0; z-index: 30; height: 54px; padding: 0 26px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: rgba(5, 11, 22, 0.75); backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.08);
+    }
+    .topbar-l { display: flex; align-items: center; gap: 12px; }
+    .mob-menu {
+      display: none; width: 34px; height: 34px; border-radius: 8px;
+      background: rgba(11, 22, 41, 0.9); border: 1px solid var(--border);
+      color: var(--text); font-size: 17px; cursor: pointer; align-items: center; justify-content: center;
+    }
+    .top-title { font-size: 13px; font-weight: 800; letter-spacing: 0.7px; color: #dbeafe; }
+    .topbar-r { display: flex; align-items: center; gap: 8px; }
+
+    .icon-btn {
+      width: 34px; height: 34px; border-radius: 9px;
+      background: rgba(10, 20, 38, 0.85); border: 1px solid rgba(245, 158, 11, 0.16);
+      color: #a9c4e6; display: inline-flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all 0.15s;
+    }
+    .icon-btn:hover { border-color: var(--sky); color: #fff; }
+
+    .role-badge {
+      height: 32px; padding: 0 11px; border-radius: 9px;
+      font-size: 11.5px; font-weight: 800; letter-spacing: 0.4px;
+      display: inline-flex; align-items: center; gap: 6px;
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      background: rgba(251, 191, 36, 0.12); color: #7dd3fc;
+      cursor: pointer;
+    }
+    .role-badge.owner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(251, 191, 36, 0.18));
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+
+    .content { width: 100%; max-width: 1240px; margin: 0 auto; padding: 26px 28px 46px; }
+    .page { display: none; animation: fadeIn 0.18s ease; }
+    .page.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .cli-path { font-family: var(--mono); font-size: 12px; color: var(--sky); margin-bottom: 6px; }
+    .page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+    .page-head h2 { font-size: 28px; font-weight: 800; letter-spacing: -0.4px; }
+    .page-head p { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+
+    .card {
+      background: var(--bg-card); backdrop-filter: blur(14px);
+      border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px;
+      box-shadow: 0 12px 36px rgba(2, 6, 16, 0.55);
+    }
+    .card-glow {
+      background: radial-gradient(circle at 85% 20%, rgba(251, 191, 36, 0.22), transparent 60%),
+                  linear-gradient(145deg, rgba(11, 25, 48, 0.92), rgba(7, 15, 30, 0.92));
+      border-color: rgba(245, 158, 11, 0.28);
+    }
+
+    /* ================= DASHBOARD ================= */
+    .dash-top { display: grid; grid-template-columns: 1.45fr 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .dash-metric-lbl { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-bottom: 6px; }
+    .dash-metric-val { font-family: var(--mono); font-size: 26px; font-weight: 800; color: #fff; }
+    .dash-metric-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .dash-mid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .card-hdr { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .card-hdr-title { display: flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 700; }
+    .card-hdr-meta { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+
+    .bar-chart { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; align-items: end; height: 148px; padding-top: 18px; }
+    .bar-col { display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; gap: 7px; }
+    .bar-num { font-family: var(--mono); font-size: 11px; font-weight: 700; color: #a7c4e6; }
+    .bar-rect {
+      width: 100%; min-height: 12px; border-radius: 7px 7px 4px 4px;
+      background: linear-gradient(180deg, rgba(251, 191, 36, 0.42), rgba(14, 116, 144, 0.45));
+      border: 1px solid rgba(245, 158, 11, 0.2); transition: height 0.35s ease;
+    }
+    .bar-col.today .bar-rect {
+      background: linear-gradient(180deg, #38bdf8, #0284c7); border-color: #7dd3fc;
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.45);
+    }
+    .bar-lbl { font-size: 11px; color: var(--muted); }
+
+    .console-card { background: #050b16; border: 1px solid rgba(245, 158, 11, 0.2); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .console-bar {
+      display: flex; align-items: center; gap: 7px; padding: 10px 14px;
+      background: rgba(10, 20, 38, 0.85); border-bottom: 1px solid rgba(245, 158, 11, 0.12);
+      font-family: var(--mono); font-size: 11.5px; color: var(--muted);
+    }
+    .dot-r { width: 9px; height: 9px; border-radius: 50%; background: #ef4444; }
+    .dot-y { width: 9px; height: 9px; border-radius: 50%; background: #f59e0b; }
+    .dot-g { width: 9px; height: 9px; border-radius: 50%; background: #10b981; }
+    .console-body { padding: 14px 16px; font-family: var(--mono); font-size: 12px; line-height: 1.7; color: #a9c7ea; flex: 1; }
+    .console-body .c-cmd { color: #e2f1ff; }
+    .console-body .c-ok { color: #34d399; }
+    .console-body .c-warn { color: #38bdf8; }
+
+    .dash-bot { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .quick-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .quick-tile {
+      background: rgba(7, 15, 29, 0.86); border: 1px solid rgba(245, 158, 11, 0.15);
+      border-radius: 11px; padding: 14px 15px; cursor: pointer; text-align: left; transition: all 0.16s ease;
+    }
+    .quick-tile:hover { border-color: var(--sky); background: rgba(13, 28, 54, 0.9); transform: translateY(-1px); }
+    .quick-tile-ico { font-size: 17px; color: var(--sky); margin-bottom: 8px; }
+    .quick-tile-t { font-size: 13.5px; font-weight: 700; color: #fff; }
+    .quick-tile-s { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .act-list { display: flex; flex-direction: column; gap: 10px; }
+    .act-row { display: flex; align-items: center; gap: 11px; padding-bottom: 10px; border-bottom: 1px solid rgba(245, 158, 11, 0.08); }
+    .act-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .act-ico {
+      width: 30px; height: 30px; border-radius: 8px; background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.22); color: var(--sky);
+      display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0;
+    }
+    .act-txt { font-size: 12.5px; color: #d8e8fa; }
+    .act-time { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* ================= KEYS & GENERATE ================= */
+    .seg-bar {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 5px;
+      border-radius: 12px; background: rgba(6, 13, 26, 0.9); border: 1px solid var(--border); margin-bottom: 14px;
+    }
+    .seg-btn {
+      padding: 10px 14px; border-radius: 9px; border: none; background: transparent;
+      color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.16s;
+    }
+    .seg-btn.active {
+      background: linear-gradient(135deg, #29b6f6, #0284c7); color: #031120; font-weight: 800;
+      box-shadow: 0 4px 18px rgba(251, 191, 36, 0.35);
+    }
+
+    .search-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .search-box-wrap { position: relative; flex: 1; }
+    .search-box-wrap svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
+    .search-box-wrap input { padding-left: 38px; }
+
+    .chips-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .chip {
+      padding: 6px 13px; border-radius: 99px; border: 1px solid rgba(245, 158, 11, 0.18);
+      background: rgba(8, 17, 33, 0.85); color: #9cb6d8; font-size: 12px; font-weight: 700; cursor: pointer; transition: all 0.15s;
+    }
+    .chip:hover { border-color: var(--sky); color: #fff; }
+    .chip.active { background: rgba(251, 191, 36, 0.16); border-color: var(--sky); color: #7dd3fc; box-shadow: 0 0 14px rgba(251, 191, 36, 0.18); }
+
+    .bulk-bar {
+      display: none; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 10px 14px; border-radius: 11px; background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.35); margin-bottom: 14px; flex-wrap: wrap;
+    }
+    .bulk-bar.show { display: flex; }
+
+    .keys-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .key-card {
+      position: relative; background: rgba(8, 17, 32, 0.86);
+      border: 1px solid rgba(245, 158, 11, 0.15); border-radius: 12px; padding: 14px 15px 12px;
+    }
+    .key-card:hover { border-color: rgba(245, 158, 11, 0.42); }
+    .key-card.selected { border-color: var(--sky); background: rgba(14, 34, 62, 0.88); }
+
+    .kc-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .kc-id { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .kc-chk { display: none; accent-color: var(--sky); width: 15px; height: 15px; cursor: pointer; }
+    .select-mode .kc-chk { display: inline-block; }
+    .kc-title { font-family: var(--mono); font-size: 13.5px; font-weight: 800; color: #f0f7ff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .kc-copy { background: transparent; border: none; color: var(--muted); cursor: pointer; font-size: 13px; padding: 2px 4px; }
+    .kc-copy:hover { color: var(--sky); }
+
+    .st-pill { padding: 3px 9px; border-radius: 99px; font-size: 11px; font-weight: 800; border: 1px solid transparent; white-space: nowrap; }
+    .st-active { background: rgba(16, 185, 129, 0.15); color: #34d399; border-color: rgba(16, 185, 129, 0.35); }
+    .st-ready { background: rgba(245, 158, 11, 0.14); color: #38bdf8; border-color: rgba(245, 158, 11, 0.32); }
+    .st-paused { background: rgba(96, 165, 250, 0.16); color: #93c5fd; border-color: rgba(96, 165, 250, 0.36); }
+    .st-expired { background: rgba(148, 163, 184, 0.12); color: #94a3b8; border-color: rgba(148, 163, 184, 0.25); }
+
+    .kc-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 11.5px; color: var(--muted); margin-bottom: 10px; flex-wrap: wrap; }
+    .kc-meta-l { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .kc-time { font-family: var(--mono); font-size: 11.5px; color: #9cb8db; }
+    .kc-prog { height: 3px; border-radius: 99px; background: rgba(255, 255, 255, 0.06); overflow: hidden; margin-bottom: 10px; }
+    .kc-prog-fill { height: 100%; background: linear-gradient(90deg, #0284c7, #38bdf8); border-radius: 99px; }
+    .kc-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    .gen-layout { display: grid; grid-template-columns: 1.55fr 1fr; gap: 18px; align-items: start; }
+    .stepper-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+    .stepper {
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--bg-field); border: 1px solid rgba(245, 158, 11, 0.18); border-radius: 10px; padding: 6px 10px;
+    }
+    .stepper button { width: 30px; height: 30px; border-radius: 7px; border: none; background: transparent; color: #a7c4e6; font-size: 18px; font-weight: 700; cursor: pointer; }
+    .stepper button:hover { background: rgba(251, 191, 36, 0.14); color: #fff; }
+    .stepper span { font-family: var(--mono); font-size: 16px; font-weight: 800; }
+
+    .dur-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .dur-tile {
+      padding: 12px 11px; border-radius: 11px; border: 1px solid rgba(245, 158, 11, 0.16);
+      background: var(--bg-field); color: #c8dcf5; text-align: left; cursor: pointer; transition: all 0.15s;
+    }
+    .dur-tile:hover { border-color: rgba(245, 158, 11, 0.45); }
+    .dur-tile.active { border-color: var(--sky); background: rgba(251, 191, 36, 0.14); box-shadow: 0 0 16px rgba(251, 191, 36, 0.18); }
+    .dur-tile strong { display: block; font-size: 13.5px; font-weight: 800; color: #fff; }
+    .dur-tile span { display: block; font-family: var(--mono); font-size: 11px; color: var(--cyan); margin-top: 3px; }
+
+    .summary-row { display: flex; align-items: center; justify-content: space-between; padding: 9px 0; border-bottom: 1px dashed rgba(245, 158, 11, 0.14); font-size: 13px; }
+    .summary-row span { color: var(--muted); }
+    .summary-row strong { font-family: var(--mono); color: #e2f1ff; }
+    .summary-total { display: flex; align-items: baseline; justify-content: space-between; padding: 16px 0 14px; }
+    .summary-total span { color: var(--muted); font-size: 13px; }
+    .summary-total strong { font-family: var(--mono); font-size: 23px; font-weight: 800; color: var(--sky); }
+
+    .gen-result { margin-top: 14px; padding: 14px; border-radius: 12px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35); display: none; }
+    .gen-result.show { display: block; }
+    .gen-result pre { font-family: var(--mono); font-size: 12px; color: #a7f3d0; white-space: pre-wrap; word-break: break-all; margin: 8px 0; max-height: 180px; overflow-y: auto; }
+
+    /* ================= WORKERS / PERMS / TWO-COL ================= */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+    .perm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .perm-chk {
+      display: flex; align-items: center; gap: 8px; padding: 9px 11px;
+      border-radius: 9px; background: var(--bg-field); border: 1px solid rgba(245, 158, 11, 0.14);
+      font-size: 12px; color: #cde1fa; cursor: pointer;
+    }
+    .perm-chk input { accent-color: var(--sky); width: 15px; height: 15px; }
+
+    .worker-list { display: flex; flex-direction: column; gap: 10px; }
+    .worker-card {
+      background: var(--bg-field); border: 1px solid rgba(245, 158, 11, 0.16);
+      border-radius: 12px; padding: 13px 14px;
+    }
+    .worker-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .worker-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+    .w-tag { font-family: var(--mono); font-size: 10.5px; padding: 2px 8px; border-radius: 6px; background: rgba(251, 191, 36, 0.12); color: #7dd3fc; border: 1px solid rgba(245, 158, 11, 0.22); }
+
+    .list-pick { display: flex; flex-direction: column; gap: 8px; max-height: 480px; overflow-y: auto; padding-right: 4px; }
+    .pick-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 12px; border-radius: 10px; background: var(--bg-field); border: 1px solid rgba(245, 158, 11, 0.14); cursor: pointer;
+    }
+    .pick-row:hover { border-color: rgba(245, 158, 11, 0.4); }
+    .pick-row.active { border-color: var(--sky); background: rgba(251, 191, 36, 0.12); }
+
+    .table-clean { width: 100%; border-collapse: collapse; }
+    .table-clean th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    .table-clean td { padding: 10px 12px; font-size: 12.5px; border-bottom: 1px solid rgba(245, 158, 11, 0.08); }
+
+    /* ================= MODALS & TOAST ================= */
+    .modal-backdrop { position: fixed; inset: 0; z-index: 5000; background: rgba(2, 6, 15, 0.78); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 18px; }
+    .modal-backdrop.show { display: flex; }
+    .modal { width: 100%; max-width: 480px; background: #081223; border: 1px solid var(--border-strong); border-radius: 15px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.75); }
+    .modal-hdr { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--border); background: rgba(11, 22, 42, 0.9); }
+    .modal-body { padding: 18px; display: flex; flex-direction: column; gap: 12px; max-height: 70vh; overflow-y: auto; }
+    .modal-ftr { padding: 13px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; }
+    .dev-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--bg-field); border: 1px solid var(--border); }
+
+    .toast {
+      position: fixed; right: 20px; bottom: 20px; z-index: 9500;
+      background: #09162b; color: #eef6ff; border: 1px solid rgba(245, 158, 11, 0.45);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.65); padding: 11px 16px; border-radius: 10px;
+      font-size: 13px; font-weight: 600; opacity: 0; transform: translateY(8px); pointer-events: none; transition: all 0.2s;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .footer-line { text-align: center; margin-top: 26px; font-family: var(--mono); font-size: 11px; color: var(--dim); }
+
+    .owner-only.hidden-role { display: none !important; }
+
+    @media (max-width: 1060px) {
+      .dash-top, .dash-mid, .dash-bot, .gen-layout, .two-col { grid-template-columns: 1fr; }
+      .keys-grid { grid-template-columns: 1fr; }
+      .dur-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 820px) {
+      .shell { grid-template-columns: 1fr; }
+      .mob-menu { display: inline-flex; }
+      .sidebar { position: fixed; top: 0; left: 0; bottom: 0; width: 250px; z-index: 200; transform: translateX(-105%); transition: transform 0.2s ease; }
+      .sidebar.open { transform: translateX(0); }
+      .content { padding: 18px 14px 36px; }
+      .topbar { padding: 0 14px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ==================== DUAL CYBER LOGIN GATE ==================== -->
+  <div id="loginGate">
+    <div class="login-card">
+      <div class="login-brand">
+        <div class="login-avatar-ring"><img src="data:image/png;base64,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" alt="ROCKET MODZ" /></div>
+        <div>
+          <h1>ROCKET MODZ</h1>
+          <p>v2.0 // GOOGLE OWNER &amp; ADMIN AUTH</p>
+        </div>
+      </div>
+
+      <div class="login-terminal">
+        <div><span class="cmd">$ auth --init --project rocketmodz-6def0</span></div>
+        <div id="loginTermLine">select Admin or Owner (Google) login...</div>
+      </div>
+
+      <div class="seg-bar" style="margin-bottom:16px;">
+        <button id="authTabWorker" class="seg-btn active" onclick="setLoginMode('worker')">🛡 Admin</button>
+        <button id="authTabOwner" class="seg-btn" onclick="setLoginMode('owner')">👑 Owner (Google)</button>
+      </div>
+
+      <!-- Admin Login -->
+      <div id="workerLoginForm">
+        <div class="field-group">
+          <div class="field-label"><span>Admin Username</span><span style="font-family:var(--mono); color:var(--cyan);">ADMIN</span></div>
+          <input id="loginWorkerUser" class="inp" type="text" placeholder="Enter admin username provided by Owner..." autocomplete="username" />
+        </div>
+        <div class="field-group">
+          <div class="field-label"><span>Password</span></div>
+          <div class="inp-wrap">
+            <input id="loginWorkerPass" class="inp" type="password" placeholder="Enter password..." autocomplete="current-password" />
+            <button type="button" class="btn btn-ghost btn-sm" onclick="togglePass('loginWorkerPass')">👁</button>
+          </div>
+        </div>
+        <button class="btn btn-sky" style="width:100%; margin-top:4px;" onclick="loginWorker()">⚡ Sign In to Admin Panel</button>
+      </div>
+
+      <!-- Owner Google Sign-In -->
+      <div id="ownerLoginForm" style="display:none;">
+        <button class="google-btn" onclick="loginOwnerGoogle()">
+          <svg width="20" height="20" viewBox="0 0 48 48">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+          Continue with Google (Owner Only)
+        </button>
+        <div class="owner-hint">
+          Only the <strong>Main Owner Google Account</strong> can enter the Owner Panel &amp; manage Admin logins. First verified Google sign-in locks ownership permanently.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN SHELL ==================== -->
+  <div class="shell">
+    <aside id="sidebar" class="sidebar">
+      <div>
+        <div class="sb-brand">
+          <img src="data:image/png;base64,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" alt="ROCKET MODZ" />
+          <div>
+            <div class="sb-brand-title">ROCKET MODZ</div>
+            <div id="sbConnStatus" class="sb-brand-sub off">v2.0 offline</div>
+          </div>
+        </div>
+
+        <div class="sb-group-lbl">// overview</div>
+        <div class="sb-nav">
+          <button class="nav-btn active" data-page="dashboard" onclick="goPage('dashboard')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              Dashboard
+            </span>
+          </button>
+        </div>
+
+        <div class="sb-group-lbl">// licenses</div>
+        <div class="sb-nav">
+          <button class="nav-btn" data-page="keys" onclick="goPage('keys')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+              All keys and logins
+            </span>
+            <span id="navKeysCount" class="nav-pill">0</span>
+          </button>
+          <button class="nav-btn" data-page="generate" onclick="goPage('generate')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Generate key
+            </span>
+          </button>
+          <button class="nav-btn" data-page="extend" onclick="goPage('extend')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Extend key
+            </span>
+          </button>
+        </div>
+
+        <div class="sb-group-lbl">// tools</div>
+        <div class="sb-nav">
+          <button class="nav-btn" data-page="hwid" onclick="goPage('hwid')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              Devices &amp; HWID
+            </span>
+            <span id="navDevCount" class="nav-pill">0</span>
+          </button>
+        </div>
+
+        <div id="ownerNavGroup" class="owner-only hidden-role">
+          <div class="sb-group-lbl">// owner</div>
+          <div class="sb-nav">
+            <button class="nav-btn" data-page="workers" onclick="goPage('workers')">
+              <span class="nav-btn-l">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                Admins
+              </span>
+              <span id="navWorkersCount" class="nav-pill">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="sb-group-lbl">// system</div>
+        <div class="sb-nav">
+          <button class="nav-btn" data-page="server" onclick="goPage('server')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg>
+              Server control
+            </span>
+          </button>
+          <button class="nav-btn" data-page="security" onclick="goPage('security')">
+            <span class="nav-btn-l">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Account and security
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="sb-bottom">
+        <div class="sb-user">
+          <div id="sbAvatar" class="sb-avatar">P</div>
+          <div style="min-width:0;">
+            <div id="sbUserName" class="sb-uname">Guest</div>
+            <div id="sbUserRole" class="sb-urole">signed out</div>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-xs" onclick="logoutPanel()" title="Sign Out">🔒</button>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-l">
+          <button class="mob-menu" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
+          <span class="top-title">ROCKET MODZ</span>
+        </div>
+        <div class="topbar-r">
+          <button class="icon-btn" onclick="toggleParticles()" title="Toggle Particles">☀</button>
+          <button class="icon-btn" onclick="refreshAll(true)" title="Sync Now">↻</button>
+          <button class="icon-btn" onclick="goPage('server')" title="Client APK Lock Status"><span id="topLockIco">🔓</span></button>
+          <button id="topRolePill" class="role-badge" onclick="goPage('security')">ADMIN</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- ==================== 1. DASHBOARD ==================== -->
+        <section id="page-dashboard" class="page active">
+          <div class="cli-path">~/panel$ overview --telemetry</div>
+          <div class="page-head">
+            <div>
+              <h2>Dashboard</h2>
+              <p>Live ROCKET MODZ RTDB overview, weekly key telemetry, and live activity feed.</p>
+            </div>
+            <button id="dashGenBtn" class="btn btn-sky" onclick="goPage('generate')">+ Generate key</button>
+          </div>
+
+          <div class="dash-top">
+            <div class="card card-glow">
+              <div class="dash-metric-lbl">active_licenses // total</div>
+              <div class="dash-metric-val"><span id="dActive">0</span> <span style="font-size:15px; color:var(--muted);">/ <span id="dTotal">0</span> keys</span></div>
+              <div class="dash-metric-sub"><span id="dReady" style="color:var(--cyan);">0</span> ready for 1st login • <span id="dLifetime">0</span> lifetime</div>
+            </div>
+            <div class="card">
+              <div class="dash-metric-lbl">bound_devices</div>
+              <div id="dDevices" class="dash-metric-val">0</div>
+              <div class="dash-metric-sub"><span id="dPaused" style="color:#93c5fd;">0</span> paused keys</div>
+            </div>
+            <div class="card">
+              <div class="dash-metric-lbl">expired_or_disabled</div>
+              <div id="dExpired" class="dash-metric-val" style="color:#fca5a5;">0</div>
+              <div class="dash-metric-sub"><a href="javascript:void(0)" onclick="goPage('server')" style="color:var(--sky); text-decoration:none;">Server &amp; cleanup →</a></div>
+            </div>
+          </div>
+
+          <div class="dash-mid">
+            <div class="card">
+              <div class="card-hdr">
+                <div class="card-hdr-title"><span style="color:var(--sky);">🔑</span> Keys made this week</div>
+                <div id="dWeekTotal" class="card-hdr-meta">0 total</div>
+              </div>
+              <div id="weekChart" class="bar-chart"></div>
+            </div>
+
+            <div class="console-card">
+              <div class="console-bar">
+                <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+                <span style="margin-left:6px;">console@rocket-modz</span>
+              </div>
+              <div id="dashConsole" class="console-body"></div>
+            </div>
+          </div>
+
+          <div class="dash-bot">
+            <div class="card">
+              <div class="card-hdr"><div class="card-hdr-title"><span style="color:var(--sky);">✦</span> Quick actions</div></div>
+              <div class="quick-grid">
+                <button class="quick-tile" onclick="goPage('generate')">
+                  <div class="quick-tile-ico">+</div>
+                  <div class="quick-tile-t">Generate key</div>
+                  <div class="quick-tile-s">Random or custom user:pass</div>
+                </button>
+                <button class="quick-tile" onclick="goPage('keys')">
+                  <div class="quick-tile-ico">🔑</div>
+                  <div class="quick-tile-t">All keys &amp; logins</div>
+                  <div class="quick-tile-s">Search, pause, or inspect HWID</div>
+                </button>
+                <button class="quick-tile" onclick="goPage('extend')">
+                  <div class="quick-tile-ico">⏱</div>
+                  <div class="quick-tile-t">Extend key</div>
+                  <div class="quick-tile-s">Add hours or edit limits</div>
+                </button>
+                <button id="quickTeamTile" class="quick-tile owner-only hidden-role" onclick="goPage('workers')">
+                  <div class="quick-tile-ico">👥</div>
+                  <div class="quick-tile-t">Admins</div>
+                  <div class="quick-tile-s">Create or manage admin logins</div>
+                </button>
+                <button id="quickSrvTile" class="quick-tile" onclick="goPage('server')">
+                  <div class="quick-tile-ico">⚙</div>
+                  <div class="quick-tile-t">Server control</div>
+                  <div class="quick-tile-s">APK lock &amp; backup tools</div>
+                </button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-hdr"><div class="card-hdr-title"><span style="color:var(--sky);">🕒</span> Recent activity</div></div>
+              <div id="recentActivity" class="act-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 2. ALL KEYS & LOGINS ==================== -->
+        <section id="page-keys" class="page">
+          <div class="cli-path">~/panel$ keys --list</div>
+          <div class="page-head">
+            <div>
+              <h2>Keys and logins</h2>
+              <p>Search keys, pause timers, manage HWIDs and see every login.</p>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <button id="selectModeBtn" class="btn btn-ghost" onclick="toggleSelectMode()">Select</button>
+              <button class="btn btn-sky" onclick="goPage('generate')">+ New key</button>
+            </div>
+          </div>
+
+          <div class="seg-bar">
+            <button id="tabKeysBtn" class="seg-btn active" onclick="setKeysSubTab('keys')">Keys</button>
+            <button id="tabLoginsBtn" class="seg-btn" onclick="setKeysSubTab('logins')">Login history</button>
+          </div>
+
+          <div id="keysViewPane">
+            <div class="search-row">
+              <div class="search-box-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input id="keysSearch" class="inp" type="text" placeholder="Search username, key, note, maker, or HWID..." oninput="renderKeysPage()" />
+              </div>
+              <select id="keysSort" class="inp" style="width:170px;" onchange="renderKeysPage()">
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+                <option value="expiring">Expiring soon</option>
+                <option value="devices">Most devices</option>
+              </select>
+            </div>
+
+            <div id="filterChips" class="chips-row"></div>
+
+            <div id="bulkBar" class="bulk-bar">
+              <span id="bulkSelCount" style="font-size:13px; font-weight:700;">0 selected</span>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn btn-ghost btn-sm" onclick="selectAllVisible()">Select All Visible</button>
+                <button class="btn btn-ghost btn-sm" onclick="bulkResetHwid()">Reset HWID</button>
+                <button class="btn btn-danger btn-sm" onclick="bulkDelete()">Delete Selected</button>
+              </div>
+            </div>
+
+            <div id="keysCardGrid" class="keys-grid"></div>
+          </div>
+
+          <div id="loginsViewPane" style="display:none;" class="card">
+            <div class="card-hdr">
+              <div class="card-hdr-title">Device Login History</div>
+              <span id="loginHistCount" class="card-hdr-meta">0 logins</span>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="table-clean">
+                <thead>
+                  <tr><th>User / Key</th><th>Device HWID</th><th>First Login</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="loginHistBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 3. GENERATE KEY ==================== -->
+        <section id="page-generate" class="page">
+          <div class="cli-path">~/panel$ keys --new</div>
+          <div class="page-head">
+            <div>
+              <h2>Generate key</h2>
+              <p>Pick the duration, device limit, and credentials for ROCKET MODZ / connected APKs.</p>
+            </div>
+          </div>
+
+          <div class="gen-layout">
+            <div class="card">
+              <div class="seg-bar" style="margin-bottom:16px;">
+                <button id="modeRandBtn" class="seg-btn active" onclick="setGenMode('random')">Random key</button>
+                <button id="modeCustBtn" class="seg-btn" onclick="setGenMode('custom')">Custom key</button>
+              </div>
+
+              <div id="randOptsWrap" class="two-col" style="margin-bottom:14px;">
+                <div>
+                  <div class="field-label"><span>Key Prefix</span></div>
+                  <select id="genPrefix" class="inp" onchange="updateGenSummary()">
+                    <option value="NP-" selected>NP-XXXX-XXXX</option>
+                    <option value="SC-">SC-XXXX-XXXX</option>
+                    <option value="">No Prefix</option>
+                  </select>
+                </div>
+                <div>
+                  <div class="field-label"><span>Timer Starts</span></div>
+                  <select id="genStartMode" class="inp" onchange="updateGenSummary()">
+                    <option value="first" selected>On 1st Login</option>
+                    <option value="now">Immediately</option>
+                  </select>
+                </div>
+              </div>
+
+              <div id="custOptsWrap" style="display:none; margin-bottom:14px;">
+                <div class="two-col" style="margin-bottom:12px;">
+                  <div>
+                    <div class="field-label"><span>Custom License Key</span></div>
+                    <div class="inp-wrap">
+                      <input id="custPass" class="inp" type="text" placeholder="Enter custom license key..." oninput="updateGenSummary()" />
+                      <button type="button" class="btn btn-ghost btn-sm" onclick="fillRandomCustKey()">🎲</button>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="field-label"><span>Timer Starts</span></div>
+                    <select id="custStartMode" class="inp" onchange="updateGenSummary()">
+                      <option value="first" selected>On 1st Login</option>
+                      <option value="now">Immediately</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stepper-row">
+                <div>
+                  <div class="field-label"><span>Max devices (0 = ∞)</span></div>
+                  <div class="stepper">
+                    <button type="button" onclick="stepVal('dev', -1)">−</button>
+                    <span id="genDevDisplay">1</span>
+                    <button type="button" onclick="stepVal('dev', 1)">+</button>
+                  </div>
+                </div>
+                <div id="countStepperWrap">
+                  <div class="field-label"><span>How many keys</span></div>
+                  <div class="stepper">
+                    <button type="button" onclick="stepVal('count', -1)">−</button>
+                    <span id="genCountDisplay">1</span>
+                    <button type="button" onclick="stepVal('count', 1)">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field-label"><span>Duration</span></div>
+              <div id="durTiles" class="dur-grid">
+                <button type="button" class="dur-tile" data-h="1" onclick="pickDur(1, '1 hour')"><strong>1 hour</strong><span>Quick trial</span></button>
+                <button type="button" class="dur-tile" data-h="6" onclick="pickDur(6, '6 hours')"><strong>6 hours</strong><span>Session pass</span></button>
+                <button type="button" class="dur-tile active" data-h="24" onclick="pickDur(24, '1 day')"><strong>1 day</strong><span>24 hours</span></button>
+                <button type="button" class="dur-tile" data-h="72" onclick="pickDur(72, '3 days')"><strong>3 days</strong><span>72 hours</span></button>
+                <button type="button" class="dur-tile" data-h="168" onclick="pickDur(168, '7 days')"><strong>7 days</strong><span>1 week</span></button>
+                <button type="button" class="dur-tile" data-h="360" onclick="pickDur(360, '15 days')"><strong>15 days</strong><span>Half month</span></button>
+                <button type="button" class="dur-tile" data-h="720" onclick="pickDur(720, '1 month')"><strong>1 month</strong><span>720 hours</span></button>
+                <button type="button" class="dur-tile" data-h="0" onclick="pickDur(0, 'Lifetime')"><strong>Lifetime</strong><span>Unlimited</span></button>
+              </div>
+
+              <div class="two-col">
+                <div>
+                  <div class="field-label"><span>Custom Hours (Optional)</span></div>
+                  <input id="genCustomHrs" class="inp" type="number" min="1" placeholder="Optional custom hours" oninput="updateGenSummary()" />
+                </div>
+                <div>
+                  <div class="field-label"><span>Buyer / Note (Optional)</span></div>
+                  <input id="genNote" class="inp" type="text" placeholder="Buyer name / Telegram..." />
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="card">
+                <div class="card-hdr"><div class="card-hdr-title"><span style="color:var(--sky); font-family:var(--mono);">&gt;_</span> Order summary</div></div>
+                <div class="summary-row"><span>Target Panel</span><strong>ROCKET MODZ</strong></div>
+                <div class="summary-row"><span>Created By</span><strong id="sumMaker">Owner</strong></div>
+                <div class="summary-row"><span>Mode</span><strong id="sumMode">Random</strong></div>
+                <div class="summary-row"><span>Devices</span><strong id="sumDevices">× 1</strong></div>
+                <div class="summary-row"><span>Keys</span><strong id="sumKeys">× 1</strong></div>
+                <div class="summary-row"><span>Timer Start</span><strong id="sumStart">1st Login</strong></div>
+                <div class="summary-total"><span>Plan</span><strong id="sumPlan">1 day • 1 key</strong></div>
+                <button id="genSubmitBtn" class="btn btn-sky" style="width:100%;" onclick="provisionKeys()">✨ Generate key</button>
+
+                <div id="genResult" class="gen-result">
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <strong style="color:#34d399; font-size:12.5px;">Provisioned License Keys</strong>
+                    <button class="btn btn-ghost btn-xs" onclick="copyText(document.getElementById('genResultText').textContent)">📋 Copy All</button>
+                  </div>
+                  <pre id="genResultText"></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 4. EXTEND KEY ==================== -->
+        <section id="page-extend" class="page">
+          <div class="cli-path">~/panel$ keys --extend</div>
+          <div class="page-head">
+            <div>
+              <h2>Extend &amp; edit key</h2>
+              <p>Select any license key to add hours, rename credentials, reset timer, or adjust device limits.</p>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-hdr"><div class="card-hdr-title">Pick License</div></div>
+              <input id="extSearch" class="inp" type="text" placeholder="Filter keys or usernames..." oninput="renderExtendPage()" style="margin-bottom:12px;" />
+              <div id="extPickList" class="list-pick"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-hdr">
+                <div class="card-hdr-title">Key Editor</div>
+                <span id="extSelectedBadge" class="card-hdr-meta">None selected</span>
+              </div>
+              <div id="extEmptyState" style="color:var(--muted); font-size:13px; padding:18px 0;">Select a key from the left list to modify or extend it.</div>
+              <div id="extEditorForm" style="display:none;">
+                <div class="field-group" style="margin-bottom:12px;">
+                  <div class="field-label"><span>License Key</span></div>
+                  <input id="extPassword" class="inp" type="text" />
+                </div>
+                <div class="field-label"><span>Quick Add Time</span></div>
+                <div style="display:flex; gap:7px; flex-wrap:wrap; margin-bottom:12px;">
+                  <button class="btn btn-ghost btn-sm" onclick="quickExtendSelected(1)">+1h</button>
+                  <button class="btn btn-ghost btn-sm" onclick="quickExtendSelected(6)">+6h</button>
+                  <button class="btn btn-ghost btn-sm" onclick="quickExtendSelected(24)">+1d</button>
+                  <button class="btn btn-ghost btn-sm" onclick="quickExtendSelected(72)">+3d</button>
+                  <button class="btn btn-ghost btn-sm" onclick="quickExtendSelected(168)">+7d</button>
+                  <button class="btn btn-ghost btn-sm" onclick="quickExtendSelected(720)">+30d</button>
+                </div>
+                <div class="two-col" style="margin-bottom:12px;">
+                  <div><div class="field-label"><span>Add Custom Hours</span></div><input id="extAddHours" class="inp" type="number" value="0" /></div>
+                  <div><div class="field-label"><span>Max Devices (0 = ∞)</span></div><input id="extMaxDevs" class="inp" type="number" min="0" /></div>
+                </div>
+                <div class="two-col" style="margin-bottom:16px;">
+                  <div><div class="field-label"><span>Duration Hours (1st Login)</span></div><input id="extDurHours" class="inp" type="number" min="0" /></div>
+                  <div><div class="field-label"><span>Note</span></div><input id="extNote" class="inp" type="text" /></div>
+                </div>
+                <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:space-between;">
+                  <button class="btn btn-ghost" onclick="resetTimerSelected()">↺ Reset to 1st Login</button>
+                  <button class="btn btn-sky" onclick="saveSelectedEdit()">Save Changes</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 5. DEVICES & HWID ==================== -->
+        <section id="page-hwid" class="page">
+          <div class="cli-path">~/panel$ hwid --inspector</div>
+          <div class="page-head">
+            <div>
+              <h2>Devices &amp; HWID manager</h2>
+              <p>Inspect bound device IDs across ROCKET MODZ keys and unbind HWIDs instantly.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="search-row">
+              <div class="search-box-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input id="hwidSearch" class="inp" type="text" placeholder="Search by HWID, username, or key..." oninput="renderHwidPage()" />
+              </div>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="table-clean">
+                <thead><tr><th>User / Key</th><th>Bound / Max</th><th>Device HWID(s)</th><th>Actions</th></tr></thead>
+                <tbody id="hwidTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 6. OWNER ONLY: ADMINS ==================== -->
+        <section id="page-workers" class="page owner-only hidden-role">
+          <div class="cli-path">~/owner$ team --admins</div>
+          <div class="page-head">
+            <div>
+              <h2>Admins Control</h2>
+              <p>Create Admin accounts with Username &amp; Password, control permissions, or revoke access anytime.</p>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-hdr">
+                <div class="card-hdr-title">Create New Admin</div>
+                <span class="st-pill st-ready">OWNER ONLY</span>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label"><span>Username (letters, numbers, _ -)</span></div>
+                <div class="inp-wrap">
+                  <input id="wrkUser" class="inp" type="text" placeholder="e.g. rohit_admin" />
+                  <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('wrkUser').value='admin_'+randToken(4).toLowerCase()">🎲</button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label"><span>Password (min 6 characters)</span></div>
+                <div class="inp-wrap">
+                  <input id="wrkPass" class="inp" type="text" placeholder="Enter strong password..." />
+                  <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('wrkPass').value='NP@'+randToken(6)">🎲</button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label"><span>Note / Reseller Tag (Optional)</span></div>
+                <input id="wrkNote" class="inp" type="text" placeholder="e.g. India Reseller" />
+              </div>
+
+              <div class="field-label"><span>Permissions</span></div>
+              <div class="perm-grid">
+                <label class="perm-chk"><input id="permCreate" type="checkbox" checked /> Create Keys</label>
+                <label class="perm-chk"><input id="permExtend" type="checkbox" checked /> Extend / Pause</label>
+                <label class="perm-chk"><input id="permHwid" type="checkbox" checked /> Reset HWID</label>
+                <label class="perm-chk"><input id="permDelete" type="checkbox" checked /> Delete Keys</label>
+                <label class="perm-chk"><input id="permLock" type="checkbox" /> Lock Client APK</label>
+              </div>
+
+              <button class="btn btn-sky" style="width:100%;" onclick="createWorkerAccount()">✨ Create Admin</button>
+
+              <div id="wrkCreatedBox" class="gen-result">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <strong style="color:#34d399; font-size:12.5px;">Admin Login Created</strong>
+                  <button class="btn btn-ghost btn-xs" onclick="copyText(document.getElementById('wrkCreatedText').textContent)">📋 Copy</button>
+                </div>
+                <pre id="wrkCreatedText"></pre>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-hdr">
+                <div class="card-hdr-title">Active Admins</div>
+                <span id="wrkTotalBadge" class="card-hdr-meta">0 accounts</span>
+              </div>
+              <div id="workersList" class="worker-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 7. SERVER CONTROL ==================== -->
+        <section id="page-server" class="page">
+          <div class="cli-path">~/rocket-modz$ server --control</div>
+          <div class="page-head">
+            <div>
+              <h2>Server control (rocketmodz-6def0)</h2>
+              <p>Control ROCKET MODZ database lock, clean expired keys, and export backups.</p>
+            </div>
+          </div>
+
+          <div class="card card-glow">
+            <div class="card-hdr">
+              <div class="card-hdr-title">🔴 ROCKET MODZ DB Kill-Switch</div>
+              <span id="srvLockPill" class="st-pill st-active">RUNNING</span>
+            </div>
+            <p style="font-size:13px; color:var(--muted); margin-bottom:16px; line-height:1.5;">
+              Isko <strong>STOP</strong> karne par <code>rocketmodz-6def0</code> par koi bhi key/device write accept nahi hoga. (Pure APK ko global rokne ke liye Master Panel use karein.)
+            </p>
+            <button id="srvToggleLockBtn" class="btn btn-danger" onclick="toggleClientLock()">🛑 STOP ROCKET DB</button>
+          </div>
+
+          <div class="card" style="margin-top:18px;">
+            <div class="card-hdr">
+              <div class="card-hdr-title">Maintenance &amp; Exports</div>
+              <span id="srvLatencyPill" class="card-hdr-meta">-- ms</span>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button class="btn btn-ghost" onclick="exportAllKeys('txt')">📋 Copy All Keys (user:pass list)</button>
+              <button class="btn btn-ghost" onclick="exportAllKeys('json')">⬇ Download Backup JSON</button>
+              <button id="srvCleanExpBtn" class="btn btn-danger" onclick="deleteExpired()">🧹 Delete All Expired Keys</button>
+              <button id="srvRemoveAllBtn" class="btn btn-danger" onclick="startRemoveAllFlow()">☢ Remove All Keys (4-Step Confirm)</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 8. ACCOUNT & SECURITY ==================== -->
+        <section id="page-security" class="page">
+          <div class="cli-path">~/panel$ auth --security</div>
+          <div class="page-head">
+            <div>
+              <h2>Account and security</h2>
+              <p>Session identity, role permissions, and password / sign-out controls.</p>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <div class="card-hdr">
+                <div class="card-hdr-title">Session Identity</div>
+                <span id="secRolePill" class="st-pill st-ready">ADMIN</span>
+              </div>
+              <div class="field-group">
+                <div class="field-label"><span>Signed In As</span></div>
+                <input id="secIdentity" class="inp" type="text" readonly />
+              </div>
+              <div class="field-group">
+                <div class="field-label"><span>Firebase Project</span></div>
+                <input class="inp" type="text" readonly value="rocketmodz-6def0 (rocketmodz-6def0-default-rtdb.asia-southeast1)" />
+              </div>
+              <div class="field-group">
+                <div class="field-label"><span>Assigned Permissions</span></div>
+                <div id="secPermsTags" class="worker-tags"></div>
+              </div>
+              <button class="btn btn-danger" onclick="logoutPanel()">🔒 Sign Out</button>
+            </div>
+
+            <div class="card" id="secWorkerPassCard" style="display:none;">
+              <div class="card-hdr"><div class="card-hdr-title">Change My Password</div></div>
+              <div class="field-group">
+                <div class="field-label"><span>New Password (min 6 chars)</span></div>
+                <input id="myNewPass" class="inp" type="password" placeholder="Enter new password..." />
+              </div>
+              <button class="btn btn-sky" onclick="changeMyWorkerPassword()">Update Password</button>
+            </div>
+
+            <div class="card owner-only hidden-role" id="secOwnerGuideCard">
+              <div class="card-hdr"><div class="card-hdr-title">👑 Owner Vercel &amp; Firebase Setup</div></div>
+              <p style="font-size:13px; color:var(--muted); line-height:1.6;">
+                1. Firebase Console → <strong>Authentication → Sign-in method</strong>: enable <strong>Google</strong> AND <strong>Email/Password</strong>.<br/>
+                2. Firebase Console → <strong>Authentication → Settings → Authorized domains</strong>: add your Vercel domain (e.g. <code>your-panel.vercel.app</code>).<br/>
+                3. Firebase Console → <strong>Realtime Database → Rules</strong>: paste <code>database.rules.json</code> &amp; Publish.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <div class="footer-line">rocket-modz v2.0 // separate console • rocketmodz-6def0 rtdb</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Devices Modal -->
+  <div id="devicesModal" class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-hdr">
+        <h3 style="font-size:15px;">Bound Devices — <span id="devModalKey" style="color:var(--sky); font-family:var(--mono);"></span></h3>
+        <button class="btn btn-ghost btn-xs" onclick="closeModal('devicesModal')">✕</button>
+      </div>
+      <div id="devModalList" class="modal-body"></div>
+      <div class="modal-ftr">
+        <button class="btn btn-danger btn-sm" onclick="resetDevicesFromModal()">Reset All Devices</button>
+        <button class="btn btn-ghost btn-sm" onclick="closeModal('devicesModal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Worker Edit Modal (Owner Only) -->
+  <div id="workerEditModal" class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-hdr">
+        <h3 style="font-size:15px;">Manage Admin — <span id="weTitle" style="color:var(--sky); font-family:var(--mono);"></span></h3>
+        <button class="btn btn-ghost btn-xs" onclick="closeModal('workerEditModal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="field-group" style="margin-bottom:0;">
+          <div class="field-label"><span>Reset / New Password (leave blank to keep current)</span></div>
+          <input id="weNewPass" class="inp" type="text" placeholder="Min 6 characters..." />
+        </div>
+        <div class="field-label" style="margin-top:6px;"><span>Permissions</span></div>
+        <div class="perm-grid" style="margin-bottom:0;">
+          <label class="perm-chk"><input id="weCreate" type="checkbox" /> Create Keys</label>
+          <label class="perm-chk"><input id="weExtend" type="checkbox" /> Extend / Pause</label>
+          <label class="perm-chk"><input id="weHwid" type="checkbox" /> Reset HWID</label>
+          <label class="perm-chk"><input id="weDelete" type="checkbox" /> Delete Keys</label>
+          <label class="perm-chk"><input id="weLock" type="checkbox" /> Lock Client APK</label>
+        </div>
+      </div>
+      <div class="modal-ftr">
+        <button class="btn btn-ghost btn-sm" onclick="closeModal('workerEditModal')">Cancel</button>
+        <button class="btn btn-sky btn-sm" onclick="saveWorkerEdit()">Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4-Step Timed Remove All Keys Modal -->
+  <div id="removeAllModal" class="modal-backdrop">
+    <div class="modal" style="border-color:rgba(239,68,68,0.5);">
+      <div class="modal-hdr">
+        <h3 style="font-size:15px; color:#fca5a5;">☢ Remove All Keys — Step <span id="raStepNum">1</span> / 4</h3>
+        <button class="btn btn-ghost btn-xs" onclick="cancelRemoveAll()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="raMsg" style="font-size:14px; font-weight:700; color:#fff; line-height:1.55;"></div>
+        <div id="raSub" style="font-size:12.5px; color:var(--muted); line-height:1.5;"></div>
+        <div style="display:flex; gap:6px; margin-top:4px;">
+          <span id="raDot1" class="w-tag">1</span>
+          <span id="raDot2" class="w-tag">2</span>
+          <span id="raDot3" class="w-tag">3</span>
+          <span id="raDot4" class="w-tag">4</span>
+        </div>
+      </div>
+      <div class="modal-ftr">
+        <button class="btn btn-ghost btn-sm" onclick="cancelRemoveAll()">Cancel (Nahi)</button>
+        <button id="raConfirmBtn" class="btn btn-danger btn-sm" disabled onclick="advanceRemoveAllStep()">Wait 3s...</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const DEFAULT_ROCKET_CONFIG = {
+      apiKey: "AIzaSyAEUBUF91yLRhZGk9AIrBiyOs_Vt4v4Gaw",
+      authDomain: "rocketmodz-6def0.firebaseapp.com",
+      databaseURL: "https://rocketmodz-6def0-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "rocketmodz-6def0",
+      storageBucket: "rocketmodz-6def0.firebasestorage.app",
+      messagingSenderId: "336661180500",
+      appId: "1:336661180500:web:d02dea0e36f2f40c7e7dc1",
+      measurementId: "G-MWTBSY3MMG"
+    };
+    let firebaseConfig = { ...DEFAULT_ROCKET_CONFIG };
+    try {
+      const savedCfg = JSON.parse(localStorage.getItem('rocketmodz_fb_config') || 'null');
+      if (savedCfg && savedCfg.apiKey) firebaseConfig = { ...DEFAULT_ROCKET_CONFIG, ...savedCfg };
+    } catch (_) {}
+    const DB_URL = firebaseConfig.databaseURL || DEFAULT_ROCKET_CONFIG.databaseURL;
+
+    function toggleFbSetup(forceOpen) {
+      const b = document.getElementById('fbSetupBody');
+      if (!b) return;
+      b.style.display = (forceOpen === true || b.style.display === 'none') ? 'block' : 'none';
+    }
+    function parseFbSnippet(raw) {
+      const keys = ['apiKey','authDomain','databaseURL','projectId','storageBucket','messagingSenderId','appId'];
+      try {
+        const j = JSON.parse(raw);
+        if (j && j.apiKey) return j;
+      } catch (_) {}
+      const out = {};
+      for (const k of keys) {
+        const m = raw.match(new RegExp(k + `\\s*:\\s*["']([^"']+)["']`));
+        if (m) out[k] = m[1];
+      }
+      return out;
+    }
+    function saveRocketFbConfig() {
+      const raw = (document.getElementById('fbConfigInput').value || '').trim();
+      const parsed = parseFbSnippet(raw);
+      if (!parsed.apiKey) return showToast('Valid apiKey nahi mila — pura firebaseConfig paste karein');
+      if (!parsed.databaseURL) parsed.databaseURL = DEFAULT_ROCKET_CONFIG.databaseURL;
+      localStorage.setItem('rocketmodz_fb_config', JSON.stringify(parsed));
+      showToast('Config saved! Reloading...');
+      setTimeout(() => location.reload(), 400);
+    }
+    function resetRocketFbConfig() {
+      localStorage.removeItem('rocketmodz_fb_config');
+      location.reload();
+    }
+
+    let auth = null;
+    if (firebaseConfig.apiKey) {
+      firebase.initializeApp(firebaseConfig);
+      auth = firebase.auth();
+    } else {
+      window.addEventListener('DOMContentLoaded', () => {
+        toggleFbSetup(true);
+        const inp = document.getElementById('fbConfigInput');
+        if (inp) inp.value = JSON.stringify(DEFAULT_ROCKET_CONFIG, null, 2);
+        setTerm('<span class="err">[SETUP] Paste rocketmodz-6def0 firebaseConfig below to enable Google/Admin Auth</span>');
+      });
+    }
+
+    let currentUser = null;
+    let sessionRole = null; // 'owner' | 'admin'
+    let sessionLabel = 'Guest';
+    let sessionPerms = { can_create: false, can_extend: false, can_reset_hwid: false, can_delete: false, can_lock_app: false };
+    let keysCache = {};
+    let workersCache = {};
+    let vaultCache = {};
+    let clientLocked = false;
+    let vipsiteEnabled = true;
+    let rocketmodzEnabled = true;
+    let db4Enabled = true;
+    let lastLatencyMs = 0;
+    let activePage = 'dashboard';
+    let keysSubTab = 'keys';
+    let statusFilter = 'all';
+    let selectMode = false;
+    let selectedKeys = new Set();
+    let genMode = 'random';
+    let genDevs = 1;
+    let genCount = 1;
+    let genHours = 24;
+    let genDurLabel = '1 day';
+    let editingKey = null;
+    let modalDevKey = null;
+    let editingWorkerUid = null;
+    let particlesEnabled = true;
+
+    /* ==================== PARTICLES ==================== */
+    (function initParticles() {
+      const cvs = document.getElementById('particleCanvas');
+      const ctx = cvs.getContext('2d');
+      let w = 0, h = 0;
+      const dots = Array.from({ length: window.innerWidth < 768 ? 22 : 48 }, () => ({
+        x: Math.random(), y: Math.random(),
+        r: Math.random() * 2.5 + 0.9,
+        vx: (Math.random() - 0.5) * 0.00024,
+        vy: -Math.random() * 0.00035 - 0.0001,
+        a: Math.random() * 0.55 + 0.18
+      }));
+      function resize() { w = cvs.width = window.innerWidth; h = cvs.height = window.innerHeight; }
+      window.addEventListener('resize', resize); resize();
+      function frame() {
+        ctx.clearRect(0, 0, w, h);
+        if (particlesEnabled) {
+          for (const d of dots) {
+            d.x = (d.x + d.vx + 1) % 1;
+            d.y = (d.y + d.vy + 1) % 1;
+            const px = d.x * w, py = d.y * h;
+            const g = ctx.createRadialGradient(px, py, 0, px, py, d.r * 5);
+            g.addColorStop(0, `rgba(245, 158, 11, ${d.a})`);
+            g.addColorStop(1, 'rgba(245, 158, 11, 0)');
+            ctx.fillStyle = g;
+            ctx.beginPath();
+            ctx.arc(px, py, d.r * 5, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    })();
+
+    function toggleParticles() {
+      particlesEnabled = !particlesEnabled;
+      showToast(particlesEnabled ? 'Particles enabled' : 'Particles paused');
+    }
+
+    /* ==================== UTILS ==================== */
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._tm);
+      t._tm = setTimeout(() => t.classList.remove('show'), 2900);
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function togglePass(id) {
+      const el = document.getElementById(id);
+      if (el) el.type = el.type === 'password' ? 'text' : 'password';
+    }
+
+    function copyText(txt) {
+      navigator.clipboard.writeText(txt).then(() => showToast('Copied!')).catch(() => showToast('Copy failed'));
+    }
+
+    function closeModal(id) { document.getElementById(id).classList.remove('show'); }
+
+    function randToken(len) {
+      const c = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let out = '';
+      for (let i = 0; i < len; i++) out += c[Math.floor(Math.random() * c.length)];
+      return out;
+    }
+
+    function isSafeCred(s) { return s && !/[.#$\[\]\/]/.test(s); }
+
+    function hasPerm(p) { return sessionRole === 'owner' || !!sessionPerms[p]; }
+
+    async function fbReq(path, method = 'GET', body = null) {
+      if (!currentUser) throw new Error('Not authenticated');
+      const token = await currentUser.getIdToken();
+      const t0 = performance.now();
+      const res = await fetch(`${DB_URL}${path}.json?auth=${encodeURIComponent(token)}`, {
+        method,
+        headers: body !== null ? { 'Content-Type': 'application/json' } : {},
+        body: body !== null ? JSON.stringify(body) : null
+      });
+      lastLatencyMs = Math.max(1, Math.round(performance.now() - t0));
+      if (!res.ok) {
+        const txt = await res.text();
+        throw new Error(`HTTP ${res.status}: ${txt}`);
+      }
+      return res.json();
+    }
+
+    /* ==================== AUTHENTICATION ==================== */
+    function setLoginMode(mode) {
+      document.getElementById('authTabWorker').classList.toggle('active', mode === 'worker');
+      document.getElementById('authTabOwner').classList.toggle('active', mode === 'owner');
+      document.getElementById('workerLoginForm').style.display = mode === 'worker' ? 'block' : 'none';
+      document.getElementById('ownerLoginForm').style.display = mode === 'owner' ? 'block' : 'none';
+    }
+
+    function setTerm(html) {
+      document.getElementById('loginTermLine').innerHTML = html;
+    }
+
+    async function loginOwnerGoogle() {
+      if (location.protocol === 'file:') {
+        setTerm('<span class="err">[ERR] Google Login requires HTTPS (Vercel) or localhost, not file://</span>');
+        return showToast('Deploy to Vercel or open on localhost for Google Sign-In');
+      }
+      setTerm('<span class="cmd">opening Google Sign-In popup...</span>');
+      try {
+        const provider = new firebase.auth.GoogleAuthProvider();
+        provider.setCustomParameters({ prompt: 'select_account' });
+        await auth.signInWithPopup(provider);
+      } catch (err) {
+        setTerm(`<span class="err">[ERR] ${escapeHtml(err.message)}</span>`);
+        showToast('Google Sign-In failed');
+      }
+    }
+
+    async function loginWorker() {
+      const rawUser = (document.getElementById('loginWorkerUser').value || '').trim().toLowerCase();
+      const pass = document.getElementById('loginWorkerPass').value || '';
+      if (!rawUser || !pass) {
+        setTerm('<span class="err">[ERR] Enter both Username and Password</span>');
+        return showToast('Enter username and password');
+      }
+      const email = rawUser.includes('@') ? rawUser : `${rawUser}@worker.rocketmodz.local`;
+      setTerm(`<span class="cmd">verifying admin ${escapeHtml(rawUser)}...</span>`);
+      try {
+        await auth.signInWithEmailAndPassword(email, pass);
+      } catch (err) {
+        setTerm(`<span class="err">[ERR] Invalid username or password</span>`);
+        showToast('Login failed');
+      }
+    }
+
+    async function logoutPanel() {
+      await auth.signOut();
+      sessionRole = null;
+      keysCache = {};
+      workersCache = {};
+      vaultCache = {};
+      document.getElementById('loginGate').classList.remove('hidden');
+      setTerm('<span class="cmd">signed out — authenticate to continue</span>');
+    }
+
+    if (auth) auth.onAuthStateChanged(async (user) => {
+      currentUser = user;
+      if (!user) {
+        document.getElementById('loginGate').classList.remove('hidden');
+        document.getElementById('sbConnStatus').textContent = 'v2.0 offline';
+        document.getElementById('sbConnStatus').classList.add('off');
+        return;
+      }
+
+      try {
+        setTerm('<span class="cmd">verifying role &amp; permissions...</span>');
+        const isGoogle = user.providerData && user.providerData.some(p => p && p.providerId === 'google.com');
+        let ownerInfo = await fbReq('/panel_owner');
+
+        if (isGoogle) {
+          if (!ownerInfo) {
+            // First verified Google user claims Owner lock permanently
+            const claim = {
+              uid: user.uid,
+              email: user.email,
+              name: user.displayName || user.email,
+              claimed_at: Math.floor(Date.now() / 1000)
+            };
+            await fbReq('/panel_owner', 'PUT', claim);
+            ownerInfo = claim;
+            showToast('Owner account claimed permanently: ' + user.email);
+          }
+          if (ownerInfo.uid !== user.uid) {
+            await auth.signOut();
+            setTerm(`<span class="err">[ACCESS DENIED] Only Main Owner (${escapeHtml(ownerInfo.email)}) allowed!</span>`);
+            showToast('Access Denied: Not Main Owner');
+            return;
+          }
+          sessionRole = 'owner';
+          sessionLabel = user.displayName || user.email || 'OWNER';
+          sessionPerms = { can_create: true, can_extend: true, can_reset_hwid: true, can_delete: true, can_lock_app: true };
+        } else {
+          // Worker / Admin login
+          const adm = await fbReq(`/panel_admins/${encodeURIComponent(user.uid)}`);
+          if (!adm || adm.active !== true) {
+            await auth.signOut();
+            setTerm('<span class="err">[BLOCKED] Admin account disabled or not authorized</span>');
+            showToast('Account disabled or unauthorized');
+            return;
+          }
+          sessionRole = 'admin';
+          sessionLabel = adm.username || user.email.split('@')[0];
+          sessionPerms = Object.assign(
+            { can_create: false, can_extend: false, can_reset_hwid: false, can_delete: false, can_lock_app: false },
+            adm.perms || {}
+          );
+        }
+
+        applyRoleUI();
+        await refreshAll(false);
+        setTerm(`<span class="ok">linked in ${lastLatencyMs} ms — welcome ${escapeHtml(sessionLabel)}</span>`);
+        document.getElementById('loginGate').classList.add('hidden');
+      } catch (err) {
+        await auth.signOut();
+        setTerm(`<span class="err">[ERR] ${escapeHtml(err.message)}</span>`);
+        showToast('Auth verification failed: ' + err.message);
+      }
+    });
+
+    function applyRoleUI() {
+      const isOwner = sessionRole === 'owner';
+      document.querySelectorAll('.owner-only').forEach(el => el.classList.toggle('hidden-role', !isOwner));
+      document.getElementById('quickSrvTile').style.display = isOwner ? 'none' : 'block';
+
+      document.getElementById('sbUserName').textContent = sessionLabel;
+      document.getElementById('sbUserRole').textContent = isOwner ? '👑 main owner' : '🛡 admin';
+      document.getElementById('sbAvatar').textContent = (sessionLabel[0] || 'P').toUpperCase();
+
+      const pill = document.getElementById('topRolePill');
+      pill.textContent = isOwner ? `👑 OWNER • ${sessionLabel}` : `🛡 ADMIN • ${sessionLabel}`;
+      pill.classList.toggle('owner', isOwner);
+
+      document.getElementById('sumMaker').textContent = sessionLabel;
+      document.getElementById('genSubmitBtn').disabled = !hasPerm('can_create');
+      document.getElementById('srvToggleLockBtn').disabled = !hasPerm('can_lock_app');
+      const tvBtn = document.getElementById('srvToggleVipBtn');
+      if (tvBtn) tvBtn.disabled = !hasPerm('can_lock_app');
+      document.getElementById('srvCleanExpBtn').disabled = !hasPerm('can_delete');
+      const raBtn = document.getElementById('srvRemoveAllBtn');
+      if (raBtn) raBtn.disabled = !hasPerm('can_delete');
+
+      if (!isOwner && activePage === 'workers') goPage('dashboard');
+    }
+
+    async function refreshAll(toastIt = false) {
+      try {
+        const data = await fbReq('/keys');
+        keysCache = {};
+        clientLocked = false;
+        vipsiteEnabled = true;
+        rocketmodzEnabled = true;
+        db4Enabled = true;
+        if (data && typeof data === 'object') {
+          for (const [k, v] of Object.entries(data)) {
+            if (k === 'panel_lock') { clientLocked = (v === true); continue; }
+            if (k === 'vipsite_enabled') { vipsiteEnabled = (v !== false); continue; }
+            if (k === 'rocketmodz_enabled') { rocketmodzEnabled = (v !== false); continue; }
+            if (k === 'db4_enabled') { db4Enabled = (v !== false); continue; }
+            if (v && typeof v === 'object') keysCache[k] = v;
+          }
+        }
+        if (sessionRole === 'owner') {
+          workersCache = (await fbReq('/panel_admins')) || {};
+          vaultCache = (await fbReq('/panel_owner_vault')) || {};
+        } else {
+          workersCache = {};
+          vaultCache = {};
+        }
+        document.getElementById('sbConnStatus').textContent = 'v2.0 online';
+        document.getElementById('sbConnStatus').classList.remove('off');
+        updateGlobalBadges();
+        renderCurrentPage();
+        if (toastIt) showToast(`Synced (${lastLatencyMs} ms)`);
+      } catch (err) {
+        document.getElementById('sbConnStatus').textContent = 'v2.0 offline';
+        document.getElementById('sbConnStatus').classList.add('off');
+        showToast('Sync failed: ' + err.message);
+      }
+    }
+
+    /* ==================== NAVIGATION ==================== */
+    function goPage(page) {
+      if (page === 'workers' && sessionRole !== 'owner') return showToast('Owner access only');
+      activePage = page;
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.page === page));
+      document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
+      if (window.innerWidth <= 820) document.getElementById('sidebar').classList.remove('open');
+      renderCurrentPage();
+    }
+
+    function renderCurrentPage() {
+      if (activePage === 'dashboard') renderDashboard();
+      else if (activePage === 'keys') renderKeysPage();
+      else if (activePage === 'generate') updateGenSummary();
+      else if (activePage === 'extend') renderExtendPage();
+      else if (activePage === 'hwid') renderHwidPage();
+      else if (activePage === 'workers') renderWorkersPage();
+      else if (activePage === 'server') renderServerPage();
+      else if (activePage === 'security') renderSecurityPage();
+    }
+
+    /* ==================== STATUS & STATS ==================== */
+    function getKeyStatus(v, nowSec) {
+      if (v.active === false) return 'paused';
+      const exp = Number(v.expires_at || 0);
+      if (exp > 0 && exp < nowSec) return 'expired';
+      const devs = v.devices && typeof v.devices === 'object' ? Object.keys(v.devices).length : 0;
+      if (!v.expires_at && Number(v.duration_hours || 0) > 0 && devs === 0) return 'ready';
+      return 'active';
+    }
+
+    function computeStats() {
+      const nowSec = Math.floor(Date.now() / 1000);
+      let total = 0, active = 0, paused = 0, ready = 0, expired = 0, devices = 0, lifetime = 0;
+      for (const v of Object.values(keysCache)) {
+        total++;
+        const st = getKeyStatus(v, nowSec);
+        if (st === 'active') active++;
+        else if (st === 'paused') paused++;
+        else if (st === 'ready') ready++;
+        else if (st === 'expired') expired++;
+        if (Number(v.duration_hours || 0) === 0) lifetime++;
+        if (v.devices && typeof v.devices === 'object') devices += Object.keys(v.devices).length;
+      }
+      return { total, active, paused, ready, expired, devices, lifetime, nowSec };
+    }
+
+    function updateGlobalBadges() {
+      const st = computeStats();
+      document.getElementById('navKeysCount').textContent = st.total;
+      document.getElementById('navDevCount').textContent = st.devices;
+      document.getElementById('navWorkersCount').textContent = Object.keys(workersCache || {}).length;
+      document.getElementById('topLockIco').textContent = clientLocked ? '🔒' : '🔓';
+    }
+
+    function relAgo(sec) {
+      const d = Math.max(0, Math.floor(Date.now() / 1000) - sec);
+      if (d < 60) return `${d}s ago`;
+      if (d < 3600) return `${Math.floor(d / 60)}m ago`;
+      if (d < 86400) return `${Math.floor(d / 3600)}h ago`;
+      return `${Math.floor(d / 86400)}d ago`;
+    }
+
+    function fmtDuration(hrs) {
+      hrs = Number(hrs || 0);
+      if (hrs === 0) return 'Lifetime';
+      if (hrs < 24) return `${hrs} hour${hrs === 1 ? '' : 's'}`;
+      const d = Math.round(hrs / 24);
+      return `${d} day${d === 1 ? '' : 's'}`;
+    }
+
+    function fmtTimeLeft(v, nowSec) {
+      const st = getKeyStatus(v, nowSec);
+      if (st === 'ready') return 'Not logged in';
+      if (st === 'paused') return 'Paused';
+      const exp = Number(v.expires_at || 0);
+      if (exp === 0) return 'Lifetime';
+      const diff = exp - nowSec;
+      if (diff <= 0) {
+        const ago = Math.abs(diff);
+        if (ago < 3600) return `Ended ${Math.floor(ago/60)}m ago`;
+        if (ago < 86400) return `Ended ${Math.floor(ago/3600)}h ago`;
+        return `Ended ${Math.floor(ago/86400)}d ago`;
+      }
+      const d = Math.floor(diff / 86400);
+      const h = Math.floor((diff % 86400) / 3600);
+      const m = Math.floor((diff % 3600) / 60);
+      if (d > 0) return `${d}d ${h}h left`;
+      if (h > 0) return `${h}h ${m}m left`;
+      return `${m}m left`;
+    }
+
+    /* ==================== 1. DASHBOARD ==================== */
+    function renderDashboard() {
+      const st = computeStats();
+      document.getElementById('dActive').textContent = st.active;
+      document.getElementById('dTotal').textContent = st.total;
+      document.getElementById('dReady').textContent = st.ready;
+      document.getElementById('dLifetime').textContent = st.lifetime;
+      document.getElementById('dDevices').textContent = st.devices;
+      document.getElementById('dPaused').textContent = st.paused;
+      document.getElementById('dExpired').textContent = st.expired;
+
+      const days = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+      const now = new Date();
+      const buckets = [];
+      for (let i = 6; i >= 0; i--) {
+        const dt = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+        const start = Math.floor(dt.getTime() / 1000);
+        const end = start + 86400;
+        let count = 0;
+        for (const v of Object.values(keysCache)) {
+          const ca = Number(v.created_at || 0);
+          if (ca >= start && ca < end) count++;
+        }
+        buckets.push({ lbl: i === 0 ? 'Today' : days[dt.getDay()], count, today: i === 0 });
+      }
+      const maxC = Math.max(1, ...buckets.map(b => b.count));
+      document.getElementById('dWeekTotal').textContent = `${buckets.reduce((a,b)=>a+b.count,0)} total`;
+      document.getElementById('weekChart').innerHTML = buckets.map(b => {
+        const pct = Math.max(10, Math.round((b.count / maxC) * 100));
+        return `<div class="bar-col ${b.today ? 'today' : ''}">
+          <div class="bar-num">${b.count}</div>
+          <div class="bar-rect" style="height:${pct}%"></div>
+          <div class="bar-lbl">${b.lbl}</div>
+        </div>`;
+      }).join('');
+
+      document.getElementById('dashConsole').innerHTML = `
+        <div class="c-cmd">$ auth --role ${escapeHtml(sessionRole || 'guest')} (${escapeHtml(sessionLabel)})</div>
+        <div class="c-ok">connected to rocketmodz-6def0 in ${lastLatencyMs || 28} ms</div>
+        <div class="c-cmd">$ keys --status</div>
+        <div class="c-warn">${st.total} total, ${st.active} active, ${st.paused} paused, ${st.ready} unused</div>
+        <div class="c-cmd">$ client-gate --check</div>
+        <div style="color:${clientLocked ? '#f87171' : '#34d399'}">${clientLocked ? 'apk access LOCKED' : 'apk access unlocked (live)'}</div>
+      `;
+
+      const events = [];
+      for (const [k, v] of Object.entries(keysCache)) {
+        const label = v.username ? `${v.username} (${k})` : k;
+        if (v.created_at) events.push({ ts: Number(v.created_at), ico: '🔑', txt: `${v.created_by ? '<strong>'+escapeHtml(v.created_by)+'</strong> created ' : 'Key '}<strong>${escapeHtml(label)}</strong> (${fmtDuration(v.duration_hours)})` });
+        if (v.devices && typeof v.devices === 'object') {
+          for (const [dev, ts] of Object.entries(v.devices)) {
+            events.push({ ts: Number(ts || 0), ico: '📱', txt: `<strong>${escapeHtml(label)}</strong> logged in on <code>${escapeHtml(dev.slice(0,10))}</code>` });
+          }
+        }
+      }
+      events.sort((a, b) => b.ts - a.ts);
+      const top5 = events.slice(0, 5);
+      document.getElementById('recentActivity').innerHTML = top5.length
+        ? top5.map(e => `<div class="act-row"><div class="act-ico">${e.ico}</div><div><div class="act-txt">${e.txt}</div><div class="act-time">${relAgo(e.ts)}</div></div></div>`).join('')
+        : '<div style="color:var(--muted); font-size:13px;">No activity yet.</div>';
+    }
+
+    /* ==================== 2. ALL KEYS & LOGINS ==================== */
+    function setKeysSubTab(tab) {
+      keysSubTab = tab;
+      document.getElementById('tabKeysBtn').classList.toggle('active', tab === 'keys');
+      document.getElementById('tabLoginsBtn').classList.toggle('active', tab === 'logins');
+      document.getElementById('keysViewPane').style.display = tab === 'keys' ? 'block' : 'none';
+      document.getElementById('loginsViewPane').style.display = tab === 'logins' ? 'block' : 'none';
+      renderKeysPage();
+    }
+
+    function toggleSelectMode() {
+      selectMode = !selectMode;
+      if (!selectMode) selectedKeys.clear();
+      document.getElementById('selectModeBtn').textContent = selectMode ? 'Cancel Select' : 'Select';
+      renderKeysPage();
+    }
+
+    function selectAllVisible() {
+      document.querySelectorAll('#keysCardGrid .key-card').forEach(el => selectedKeys.add(el.dataset.key));
+      renderKeysPage();
+    }
+
+    function renderKeysPage() {
+      const st = computeStats();
+      const chips = [['all', `All ${st.total}`], ['active', `Active ${st.active}`], ['paused', `Paused ${st.paused}`], ['ready', `Unused ${st.ready}`], ['expired', `Expired ${st.expired}`]];
+      document.getElementById('filterChips').innerHTML = chips.map(([id, lbl]) =>
+        `<button class="chip ${statusFilter === id ? 'active' : ''}" data-filter="${id}">${lbl}</button>`
+      ).join('');
+
+      document.getElementById('bulkBar').classList.toggle('show', selectMode);
+      document.getElementById('bulkSelCount').textContent = `${selectedKeys.size} selected`;
+
+      if (keysSubTab === 'logins') {
+        const logins = [];
+        for (const [k, v] of Object.entries(keysCache)) {
+          if (v.devices && typeof v.devices === 'object') {
+            for (const [dev, ts] of Object.entries(v.devices)) {
+              logins.push({ k, user: v.username || k, dev, ts: Number(ts || 0), st: getKeyStatus(v, st.nowSec) });
+            }
+          }
+        }
+        logins.sort((a, b) => b.ts - a.ts);
+        document.getElementById('loginHistCount').textContent = `${logins.length} bound logins`;
+        document.getElementById('loginHistBody').innerHTML = logins.length ? logins.map(l => `
+          <tr data-key="${escapeHtml(l.k)}" data-dev="${escapeHtml(l.dev)}">
+            <td><strong>${escapeHtml(l.user)}</strong><div style="font-family:var(--mono); font-size:11px; color:var(--muted);">${escapeHtml(l.k)}</div></td>
+            <td><code>${escapeHtml(l.dev)}</code></td>
+            <td style="font-family:var(--mono); font-size:12px;">${l.ts ? new Date(l.ts*1000).toLocaleString() : '—'}</td>
+            <td><span class="st-pill st-${l.st}">${l.st}</span></td>
+            <td><button class="btn btn-danger btn-xs" ${hasPerm('can_reset_hwid') ? '' : 'disabled'} data-act="unbind">Unbind</button></td>
+          </tr>
+        `).join('') : '<tr><td colspan="5" style="color:var(--muted); text-align:center;">No device logins yet.</td></tr>';
+        return;
+      }
+
+      const q = (document.getElementById('keysSearch').value || '').trim().toLowerCase();
+      const sortBy = document.getElementById('keysSort').value;
+      let entries = Object.entries(keysCache).filter(([k, v]) => {
+        const ks = getKeyStatus(v, st.nowSec);
+        if (statusFilter !== 'all' && ks !== statusFilter) return false;
+        if (!q) return true;
+        const devs = v.devices ? Object.keys(v.devices).join(' ').toLowerCase() : '';
+        return k.toLowerCase().includes(q) || (v.username || '').toLowerCase().includes(q) || (v.note || '').toLowerCase().includes(q) || (v.created_by || '').toLowerCase().includes(q) || devs.includes(q);
+      });
+
+      entries.sort((a, b) => {
+        if (sortBy === 'oldest') return (a[1].created_at || 0) - (b[1].created_at || 0);
+        if (sortBy === 'expiring') return (a[1].expires_at || 9e12) - (b[1].expires_at || 9e12);
+        if (sortBy === 'devices') return Object.keys(b[1].devices || {}).length - Object.keys(a[1].devices || {}).length;
+        return (b[1].created_at || 0) - (a[1].created_at || 0);
+      });
+
+      const grid = document.getElementById('keysCardGrid');
+      grid.classList.toggle('select-mode', selectMode);
+      if (!entries.length) {
+        grid.innerHTML = '<div class="card" style="grid-column:1/-1; text-align:center; color:var(--muted);">No matching keys found.</div>';
+        return;
+      }
+
+      grid.innerHTML = entries.map(([k, v]) => {
+        const ks = getKeyStatus(v, st.nowSec);
+        const [pCls, pLbl] = ({ active:['st-active','Active'], ready:['st-ready','Unused'], paused:['st-paused','❄ Paused'], expired:['st-expired','Expired'] })[ks] || ['st-expired', ks];
+        const devs = v.devices && typeof v.devices === 'object' ? Object.keys(v.devices).length : 0;
+        const maxD = Number(v.max_devices || 0);
+        const devTxt = maxD === 0 ? `${devs}/∞` : `${devs}/${maxD}`;
+        const durH = Number(v.duration_hours || 0);
+        const exp = Number(v.expires_at || 0);
+        let pct = 100;
+        if (ks === 'expired') pct = 0;
+        else if (durH > 0 && exp > 0) pct = Math.max(0, Math.min(100, Math.round(((exp - st.nowSec) / (durH * 3600)) * 100)));
+
+        const title = k;
+        const isSel = selectedKeys.has(k);
+        return `
+          <div class="key-card ${isSel ? 'selected' : ''}" data-key="${escapeHtml(k)}">
+            <div class="kc-top">
+              <div class="kc-id">
+                <input type="checkbox" class="kc-chk" ${isSel ? 'checked' : ''} />
+                <span class="kc-title" title="${escapeHtml(title)}">${escapeHtml(title)}</span>
+                <button class="kc-copy" data-act="copy" title="Copy Credentials">⧉</button>
+              </div>
+              <span class="st-pill ${pCls}">${pLbl}</span>
+            </div>
+            <div class="kc-meta">
+              <div class="kc-meta-l">
+                <span>🕒 ${fmtDuration(durH)}</span>
+                <span>📱 ${devTxt}</span>
+                ${v.created_by ? `<span>👤 ${escapeHtml(v.created_by)}</span>` : ''}
+                ${v.note ? `<span>📝 ${escapeHtml(v.note)}</span>` : ''}
+              </div>
+              <span class="kc-time">${fmtTimeLeft(v, st.nowSec)}</span>
+            </div>
+            <div class="kc-prog"><div class="kc-prog-fill" style="width:${pct}%"></div></div>
+            <div class="kc-actions">
+              <button class="btn btn-ghost btn-xs" data-act="devices">📱 Devices (${devs})</button>
+              <button class="btn btn-ghost btn-xs" ${hasPerm('can_extend')?'':'disabled'} data-act="extend">⏱ Extend</button>
+              <button class="btn btn-ghost btn-xs" ${hasPerm('can_extend')?'':'disabled'} data-act="pause">${v.active === false ? '▶ Enable' : '❄ Pause'}</button>
+              <button class="btn btn-ghost btn-xs" ${hasPerm('can_reset_hwid')?'':'disabled'} data-act="reset">↺ HWID</button>
+              <button class="btn btn-danger btn-xs" ${hasPerm('can_delete')?'':'disabled'} data-act="delete">🗑</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('filterChips').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-filter]');
+      if (btn) { statusFilter = btn.dataset.filter; renderKeysPage(); }
+    });
+    document.getElementById('keysCardGrid').addEventListener('change', (e) => {
+      const chk = e.target.closest('.kc-chk');
+      const card = e.target.closest('.key-card');
+      if (!chk || !card) return;
+      if (chk.checked) selectedKeys.add(card.dataset.key); else selectedKeys.delete(card.dataset.key);
+      renderKeysPage();
+    });
+    document.getElementById('keysCardGrid').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-act]');
+      const card = e.target.closest('.key-card');
+      if (!btn || !card) return;
+      const k = card.dataset.key, v = keysCache[k] || {}, act = btn.dataset.act;
+      if (act === 'copy') copyText(k);
+      else if (act === 'devices') openDevicesModal(k);
+      else if (act === 'extend') jumpExtend(k);
+      else if (act === 'pause') togglePause(k, v.active === false);
+      else if (act === 'reset') resetKeyHwid(k);
+      else if (act === 'delete') deleteOneKey(k);
+    });
+    document.getElementById('loginHistBody').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-act="unbind"]');
+      const tr = e.target.closest('tr');
+      if (btn && tr) unbindDevice(tr.dataset.key, tr.dataset.dev);
+    });
+
+    async function bulkResetHwid() {
+      if (!hasPerm('can_reset_hwid')) return showToast('Permission denied');
+      if (!selectedKeys.size) return showToast('Select keys first');
+      for (const k of selectedKeys) await fbReq(`/keys/${encodeURIComponent(k)}/devices`, 'DELETE');
+      showToast(`Reset HWID for ${selectedKeys.size} keys`);
+      selectedKeys.clear();
+      await refreshAll();
+    }
+
+    async function bulkDelete() {
+      if (!hasPerm('can_delete')) return showToast('Permission denied');
+      if (!selectedKeys.size) return showToast('Select keys first');
+      if (!confirm(`Delete ${selectedKeys.size} selected keys permanently?`)) return;
+      for (const k of selectedKeys) await fbReq(`/keys/${encodeURIComponent(k)}`, 'DELETE');
+      showToast(`Deleted ${selectedKeys.size} keys`);
+      selectedKeys.clear();
+      await refreshAll();
+    }
+
+    /* ==================== 3. GENERATE KEY ==================== */
+    function setGenMode(mode) {
+      genMode = mode;
+      document.getElementById('modeRandBtn').classList.toggle('active', mode === 'random');
+      document.getElementById('modeCustBtn').classList.toggle('active', mode === 'custom');
+      document.getElementById('randOptsWrap').style.display = mode === 'random' ? 'grid' : 'none';
+      document.getElementById('custOptsWrap').style.display = mode === 'custom' ? 'block' : 'none';
+      document.getElementById('countStepperWrap').style.display = mode === 'random' ? 'block' : 'none';
+      if (mode === 'custom') genCount = 1;
+      updateGenSummary();
+    }
+    function fillRandomCustKey() { document.getElementById('custPass').value = 'NP-' + randToken(4) + '-' + randToken(4); updateGenSummary(); }
+    function stepVal(kind, delta) {
+      if (kind === 'dev') {
+        genDevs = Math.max(0, Math.min(50, genDevs + delta));
+        document.getElementById('genDevDisplay').textContent = genDevs === 0 ? '∞' : genDevs;
+      } else {
+        genCount = Math.max(1, Math.min(50, genCount + delta));
+        document.getElementById('genCountDisplay').textContent = genCount;
+      }
+      updateGenSummary();
+    }
+    function pickDur(hours, label) {
+      genHours = hours; genDurLabel = label;
+      document.getElementById('genCustomHrs').value = '';
+      document.querySelectorAll('#durTiles .dur-tile').forEach(b => b.classList.toggle('active', Number(b.dataset.h) === hours));
+      updateGenSummary();
+    }
+    function updateGenSummary() {
+      const custHrs = Number(document.getElementById('genCustomHrs').value || 0);
+      const durTxt = custHrs > 0 ? `${custHrs}h` : genDurLabel;
+      const sm = genMode === 'random' ? document.getElementById('genStartMode').value : document.getElementById('custStartMode').value;
+      const cnt = genMode === 'random' ? genCount : 1;
+      document.getElementById('sumMaker').textContent = sessionLabel;
+      document.getElementById('sumMode').textContent = genMode === 'random' ? 'Random' : 'Custom';
+      document.getElementById('sumDevices').textContent = genDevs === 0 ? '∞ Unlimited' : `× ${genDevs}`;
+      document.getElementById('sumKeys').textContent = `× ${cnt}`;
+      document.getElementById('sumStart').textContent = sm === 'now' ? 'Immediate' : '1st Login';
+      document.getElementById('sumPlan').textContent = `${durTxt} • ${cnt} key${cnt > 1 ? 's' : ''}`;
+    }
+
+    async function provisionKeys() {
+      if (!hasPerm('can_create')) return showToast('Permission denied: cannot create keys');
+      const custHrs = Number(document.getElementById('genCustomHrs').value || 0);
+      const durHours = custHrs > 0 ? custHrs : genHours;
+      const note = document.getElementById('genNote').value.trim();
+      const sm = genMode === 'random' ? document.getElementById('genStartMode').value : document.getElementById('custStartMode').value;
+      const nowSec = Math.floor(Date.now() / 1000);
+      const expiresAt = (durHours > 0 && sm === 'now') ? (nowSec + durHours * 3600) : null;
+
+      const created = [];
+      try {
+        if (genMode === 'custom') {
+          const k = document.getElementById('custPass').value.trim();
+          if (!k) return showToast('Enter a License Key');
+          if (!isSafeCred(k)) return showToast('Avoid . # $ [ ] / in key');
+          await fbReq(`/keys/${encodeURIComponent(k)}`, 'PUT', {
+            active: true, created_at: nowSec, created_by: sessionLabel,
+            duration_hours: durHours, expires_at: expiresAt, max_devices: genDevs, note
+          });
+          created.push(k);
+        } else {
+          const pref = document.getElementById('genPrefix').value;
+          for (let i = 0; i < genCount; i++) {
+            const k = pref + randToken(4) + '-' + randToken(4);
+            await fbReq(`/keys/${encodeURIComponent(k)}`, 'PUT', {
+              active: true, created_at: nowSec, created_by: sessionLabel,
+              duration_hours: durHours, expires_at: expiresAt, max_devices: genDevs, note
+            });
+            created.push(k);
+          }
+        }
+        document.getElementById('genResultText').textContent = created.join('\n');
+        document.getElementById('genResult').classList.add('show');
+        showToast(`Created ${created.length} key(s)`);
+        await refreshAll();
+      } catch (err) {
+        showToast('Create failed: ' + err.message);
+      }
+    }
+
+    /* ==================== 4. EXTEND KEY ==================== */
+    function jumpExtend(k) { editingKey = k; goPage('extend'); }
+    function selectExtendKey(k) {
+      editingKey = k;
+      const v = keysCache[k];
+      if (!v) return;
+      document.getElementById('extSelectedBadge').textContent = k;
+      document.getElementById('extEmptyState').style.display = 'none';
+      document.getElementById('extEditorForm').style.display = 'block';
+      document.getElementById('extPassword').value = k;
+      document.getElementById('extAddHours').value = 0;
+      document.getElementById('extMaxDevs').value = Number(v.max_devices || 0);
+      document.getElementById('extDurHours').value = Number(v.duration_hours || 0);
+      document.getElementById('extNote').value = v.note || '';
+      renderExtendPage();
+    }
+    function renderExtendPage() {
+      const q = (document.getElementById('extSearch').value || '').trim().toLowerCase();
+      const nowSec = Math.floor(Date.now() / 1000);
+      const list = Object.entries(keysCache)
+        .filter(([k, v]) => !q || k.toLowerCase().includes(q) || (v.username || '').toLowerCase().includes(q))
+        .sort((a, b) => (b[1].created_at || 0) - (a[1].created_at || 0));
+
+      document.getElementById('extPickList').innerHTML = list.map(([k, v]) => {
+        const st = getKeyStatus(v, nowSec);
+        return `<div class="pick-row ${editingKey === k ? 'active' : ''}" data-key="${escapeHtml(k)}">
+          <div>
+            <strong style="font-family:var(--mono); font-size:12.5px;">${escapeHtml(v.username ? v.username + ' • ' + k : k)}</strong>
+            <div style="font-size:11px; color:var(--muted);">${fmtTimeLeft(v, nowSec)}</div>
+          </div>
+          <span class="st-pill st-${st}">${st}</span>
+        </div>`;
+      }).join('') || '<div style="color:var(--muted); font-size:13px;">No keys loaded.</div>';
+      if (editingKey && keysCache[editingKey] && document.getElementById('extEditorForm').style.display === 'none') selectExtendKey(editingKey);
+    }
+    document.getElementById('extPickList').addEventListener('click', (e) => {
+      const row = e.target.closest('.pick-row');
+      if (row) selectExtendKey(row.dataset.key);
+    });
+
+    async function quickExtendSelected(addH) {
+      if (!hasPerm('can_extend')) return showToast('Permission denied');
+      if (!editingKey || !keysCache[editingKey]) return;
+      const v = keysCache[editingKey], nowSec = Math.floor(Date.now() / 1000);
+      const baseExp = (v.expires_at && v.expires_at > nowSec) ? v.expires_at : nowSec;
+      await fbReq(`/keys/${encodeURIComponent(editingKey)}`, 'PATCH', {
+        active: true, expires_at: baseExp + addH * 3600, duration_hours: Number(v.duration_hours || 0) + addH
+      });
+      showToast(`Extended +${addH}h`);
+      await refreshAll();
+      selectExtendKey(editingKey);
+    }
+    async function resetTimerSelected() {
+      if (!hasPerm('can_extend')) return showToast('Permission denied');
+      if (!editingKey || !keysCache[editingKey]) return;
+      const dh = Number(document.getElementById('extDurHours').value || 24);
+      await fbReq(`/keys/${encodeURIComponent(editingKey)}`, 'PATCH', { active: true, expires_at: null, duration_hours: dh > 0 ? dh : 24 });
+      showToast('Timer reset to 1st Login');
+      await refreshAll();
+      selectExtendKey(editingKey);
+    }
+    async function saveSelectedEdit() {
+      if (!hasPerm('can_extend')) return showToast('Permission denied');
+      if (!editingKey || !keysCache[editingKey]) return;
+      const oldKey = editingKey, oldVal = keysCache[oldKey];
+      const newPass = document.getElementById('extPassword').value.trim();
+      const addH = Number(document.getElementById('extAddHours').value || 0);
+      const maxD = Number(document.getElementById('extMaxDevs').value || 0);
+      const durH = Number(document.getElementById('extDurHours').value || 0);
+      const note = document.getElementById('extNote').value.trim();
+      if (!newPass || !isSafeCred(newPass)) return showToast('Invalid characters in license key');
+
+      const nowSec = Math.floor(Date.now() / 1000);
+      let newExp = oldVal.expires_at ?? null, newDur = durH;
+      if (addH !== 0) {
+        const base = (newExp && newExp > nowSec) ? newExp : nowSec;
+        newExp = base + addH * 3600;
+        newDur = Math.max(0, newDur + addH);
+      }
+      if (newDur === 0) newExp = null;
+
+      const updated = { ...oldVal, max_devices: maxD, duration_hours: newDur, expires_at: newExp, note };
+      delete updated.username;
+      if (newPass !== oldKey) {
+        if (!hasPerm('can_create') || !hasPerm('can_delete')) return showToast('Renaming key requires Create + Delete permission');
+        await fbReq(`/keys/${encodeURIComponent(newPass)}`, 'PUT', updated);
+        await fbReq(`/keys/${encodeURIComponent(oldKey)}`, 'DELETE');
+        editingKey = newPass;
+      } else {
+        await fbReq(`/keys/${encodeURIComponent(oldKey)}`, 'PUT', updated);
+      }
+      showToast('Key updated');
+      await refreshAll();
+      selectExtendKey(editingKey);
+    }
+
+    /* ==================== 5. HWID & DEVICES ==================== */
+    function renderHwidPage() {
+      const q = (document.getElementById('hwidSearch').value || '').trim().toLowerCase();
+      const rows = Object.entries(keysCache).filter(([k, v]) => {
+        const devs = v.devices && typeof v.devices === 'object' ? Object.keys(v.devices) : [];
+        if (!devs.length && !q) return false;
+        if (!q) return true;
+        return k.toLowerCase().includes(q) || (v.username || '').toLowerCase().includes(q) || devs.some(d => d.toLowerCase().includes(q));
+      });
+      document.getElementById('hwidTableBody').innerHTML = rows.length ? rows.map(([k, v]) => {
+        const devs = v.devices && typeof v.devices === 'object' ? Object.keys(v.devices) : [];
+        const maxD = Number(v.max_devices || 0);
+        return `<tr data-key="${escapeHtml(k)}">
+          <td><strong>${escapeHtml(v.username || k)}</strong><div style="font-family:var(--mono); font-size:11px; color:var(--muted);">${escapeHtml(k)}</div></td>
+          <td>${devs.length} / ${maxD === 0 ? '∞' : maxD}</td>
+          <td>${devs.length ? devs.map(d => `<span class="chip" style="padding:3px 9px; margin:2px; cursor:default;">${escapeHtml(d)}</span>`).join('') : '<span style="color:var(--muted);">None</span>'}</td>
+          <td>
+            <button class="btn btn-ghost btn-xs" data-act="inspect">Inspect</button>
+            <button class="btn btn-danger btn-xs" ${hasPerm('can_reset_hwid')?'':'disabled'} data-act="reset">Reset All</button>
+          </td>
+        </tr>`;
+      }).join('') : '<tr><td colspan="4" style="color:var(--muted); text-align:center;">No bound HWIDs matching filter.</td></tr>';
+    }
+    document.getElementById('hwidTableBody').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-act]'), tr = e.target.closest('tr');
+      if (!btn || !tr) return;
+      if (btn.dataset.act === 'inspect') openDevicesModal(tr.dataset.key);
+      else if (btn.dataset.act === 'reset') resetKeyHwid(tr.dataset.key);
+    });
+
+    function openDevicesModal(k) {
+      modalDevKey = k;
+      const v = keysCache[k] || {};
+      document.getElementById('devModalKey').textContent = v.username ? `${v.username} (${k})` : k;
+      const devs = v.devices && typeof v.devices === 'object' ? Object.entries(v.devices) : [];
+      document.getElementById('devModalList').innerHTML = devs.length ? devs.map(([dev, ts]) => `
+        <div class="dev-item" data-dev="${escapeHtml(dev)}">
+          <div><code style="color:#7dd3fc;">${escapeHtml(dev)}</code><div style="font-size:11px; color:var(--muted); margin-top:2px;">First seen: ${ts ? new Date(Number(ts)*1000).toLocaleString() : '—'}</div></div>
+          <button class="btn btn-danger btn-xs" ${hasPerm('can_reset_hwid')?'':'disabled'} data-act="unbind">Unbind</button>
+        </div>
+      `).join('') : '<div style="color:var(--muted);">No devices bound.</div>';
+      document.getElementById('devicesModal').classList.add('show');
+    }
+    document.getElementById('devModalList').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-act="unbind"]'), row = e.target.closest('.dev-item');
+      if (btn && row && modalDevKey) unbindDevice(modalDevKey, row.dataset.dev);
+    });
+
+    async function unbindDevice(k, dev) {
+      if (!hasPerm('can_reset_hwid')) return showToast('Permission denied');
+      await fbReq(`/keys/${encodeURIComponent(k)}/devices/${encodeURIComponent(dev)}`, 'DELETE');
+      showToast('Device unbound');
+      await refreshAll();
+      if (document.getElementById('devicesModal').classList.contains('show')) openDevicesModal(k);
+    }
+    async function resetDevicesFromModal() {
+      if (!modalDevKey) return;
+      await resetKeyHwid(modalDevKey);
+      closeModal('devicesModal');
+    }
+    async function resetKeyHwid(k) {
+      if (!hasPerm('can_reset_hwid')) return showToast('Permission denied');
+      await fbReq(`/keys/${encodeURIComponent(k)}/devices`, 'DELETE');
+      showToast('HWID reset for ' + k);
+      await refreshAll();
+    }
+    async function togglePause(k, wasPaused) {
+      if (!hasPerm('can_extend')) return showToast('Permission denied');
+      await fbReq(`/keys/${encodeURIComponent(k)}`, 'PATCH', { active: wasPaused });
+      showToast(wasPaused ? 'Key enabled' : 'Key paused');
+      await refreshAll();
+    }
+    async function deleteOneKey(k) {
+      if (!hasPerm('can_delete')) return showToast('Permission denied');
+      if (!confirm(`Delete key ${k}?`)) return;
+      await fbReq(`/keys/${encodeURIComponent(k)}`, 'DELETE');
+      showToast('Deleted ' + k);
+      await refreshAll();
+    }
+
+    /* ==================== 6. OWNER ONLY: ADMINS & WORKERS ==================== */
+    function getSecondaryAuthApp() {
+      const existing = firebase.apps.find(a => a.name === 'workerMgr');
+      return existing || firebase.initializeApp(firebaseConfig, 'workerMgr');
+    }
+
+    async function createWorkerAccount() {
+      if (sessionRole !== 'owner') return showToast('Owner only');
+      const rawUser = (document.getElementById('wrkUser').value || '').trim().toLowerCase();
+      const pass = (document.getElementById('wrkPass').value || '').trim();
+      const note = (document.getElementById('wrkNote').value || '').trim();
+
+      if (!/^[a-z0-9_-]{3,24}$/.test(rawUser)) return showToast('Username: 3-24 lowercase letters, numbers, _ or -');
+      if (pass.length < 6) return showToast('Password must be at least 6 characters');
+
+      const email = `${rawUser}@worker.rocketmodz.local`;
+      const perms = {
+        can_create: document.getElementById('permCreate').checked,
+        can_extend: document.getElementById('permExtend').checked,
+        can_reset_hwid: document.getElementById('permHwid').checked,
+        can_delete: document.getElementById('permDelete').checked,
+        can_lock_app: document.getElementById('permLock').checked
+      };
+
+      const secApp = getSecondaryAuthApp();
+      try {
+        const cred = await secApp.auth().createUserWithEmailAndPassword(email, pass);
+        const wUid = cred.user.uid;
+        await secApp.auth().signOut();
+
+        const nowSec = Math.floor(Date.now() / 1000);
+        await fbReq(`/panel_admins/${encodeURIComponent(wUid)}`, 'PUT', {
+          uid: wUid, username: rawUser, email, role: 'admin', active: true,
+          note, perms, created_at: nowSec, created_by: currentUser.email
+        });
+        await fbReq(`/panel_owner_vault/${encodeURIComponent(wUid)}`, 'PUT', {
+          username: rawUser, email, password: pass
+        });
+
+        document.getElementById('wrkCreatedText').textContent = `Panel: ${location.origin}\nUsername: ${rawUser}\nPassword: ${pass}`;
+        document.getElementById('wrkCreatedBox').classList.add('show');
+        document.getElementById('wrkUser').value = '';
+        document.getElementById('wrkPass').value = '';
+        document.getElementById('wrkNote').value = '';
+        showToast('Admin created: ' + rawUser);
+        await refreshAll();
+      } catch (err) {
+        try { await secApp.auth().signOut(); } catch (e) {}
+        showToast('Create failed: ' + err.message);
+      }
+    }
+
+    function renderWorkersPage() {
+      if (sessionRole !== 'owner') return;
+      const entries = Object.entries(workersCache || {}).filter(([, v]) => v && typeof v === 'object');
+      document.getElementById('wrkTotalBadge').textContent = `${entries.length} accounts`;
+
+      const keyCounts = {};
+      for (const kObj of Object.values(keysCache)) {
+        if (kObj.created_by) keyCounts[kObj.created_by] = (keyCounts[kObj.created_by] || 0) + 1;
+      }
+
+      const listEl = document.getElementById('workersList');
+      listEl.innerHTML = entries.length ? entries.map(([uid, w]) => {
+        const v = (vaultCache && vaultCache[uid]) || {};
+        const p = w.perms || {};
+        const tags = [
+          p.can_create ? 'Create' : null,
+          p.can_extend ? 'Extend/Pause' : null,
+          p.can_reset_hwid ? 'HWID' : null,
+          p.can_delete ? 'Delete' : null,
+          p.can_lock_app ? 'APK Lock' : null
+        ].filter(Boolean);
+        return `
+          <div class="worker-card" data-uid="${escapeHtml(uid)}">
+            <div class="worker-top">
+              <div>
+                <strong style="font-family:var(--mono); font-size:14px;">${escapeHtml(w.username)}</strong>
+                <div style="font-size:11px; color:var(--muted); margin-top:2px;">
+                  Pass: <code>${escapeHtml(v.password || '••••••')}</code> • Keys made: ${keyCounts[w.username] || 0}
+                  ${w.note ? ` • ${escapeHtml(w.note)}` : ''}
+                </div>
+              </div>
+              <span class="st-pill ${w.active ? 'st-active' : 'st-expired'}">${w.active ? 'Active' : 'Blocked'}</span>
+            </div>
+            <div class="worker-tags">
+              ${tags.length ? tags.map(t => `<span class="w-tag">${t}</span>`).join('') : '<span class="w-tag">Read Only</span>'}
+            </div>
+            <div class="kc-actions">
+              <button class="btn btn-ghost btn-xs" data-wact="copy">📋 Copy Login</button>
+              <button class="btn btn-ghost btn-xs" data-wact="edit">⚙ Edit / Pass</button>
+              <button class="btn btn-ghost btn-xs" data-wact="toggle">${w.active ? '❄ Block' : '▶ Unblock'}</button>
+              <button class="btn btn-danger btn-xs" data-wact="delete">🗑 Delete</button>
+            </div>
+          </div>
+        `;
+      }).join('') : '<div style="color:var(--muted); font-size:13px;">No Admin accounts created yet.</div>';
+    }
+
+    document.getElementById('workersList').addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-wact]');
+      const card = e.target.closest('.worker-card');
+      if (!btn || !card) return;
+      const uid = card.dataset.uid;
+      const w = workersCache[uid] || {};
+      const v = (vaultCache && vaultCache[uid]) || {};
+      const act = btn.dataset.wact;
+
+      if (act === 'copy') {
+        copyText(`Admin URL: ${location.origin}\nUsername: ${w.username}\nPassword: ${v.password || '(set in panel)'}`);
+      } else if (act === 'edit') {
+        editingWorkerUid = uid;
+        document.getElementById('weTitle').textContent = w.username || uid;
+        document.getElementById('weNewPass').value = '';
+        const p = w.perms || {};
+        document.getElementById('weCreate').checked = !!p.can_create;
+        document.getElementById('weExtend').checked = !!p.can_extend;
+        document.getElementById('weHwid').checked = !!p.can_reset_hwid;
+        document.getElementById('weDelete').checked = !!p.can_delete;
+        document.getElementById('weLock').checked = !!p.can_lock_app;
+        document.getElementById('workerEditModal').classList.add('show');
+      } else if (act === 'toggle') {
+        await fbReq(`/panel_admins/${encodeURIComponent(uid)}`, 'PATCH', { active: !w.active });
+        showToast(w.active ? 'Admin blocked' : 'Admin unblocked');
+        await refreshAll();
+      } else if (act === 'delete') {
+        if (!confirm(`Delete admin "${w.username}" permanently?`)) return;
+        if (v.email && v.password) {
+          const secApp = getSecondaryAuthApp();
+          try {
+            const c = await secApp.auth().signInWithEmailAndPassword(v.email, v.password);
+            await c.user.delete();
+          } catch (err) {
+            try { await secApp.auth().signOut(); } catch (x) {}
+          }
+        }
+        await fbReq(`/panel_admins/${encodeURIComponent(uid)}`, 'DELETE');
+        await fbReq(`/panel_owner_vault/${encodeURIComponent(uid)}`, 'DELETE');
+        showToast('Admin deleted');
+        await refreshAll();
+      }
+    });
+
+    async function saveWorkerEdit() {
+      if (!editingWorkerUid) return;
+      const uid = editingWorkerUid;
+      const w = workersCache[uid] || {};
+      const v = (vaultCache && vaultCache[uid]) || {};
+      const newPass = (document.getElementById('weNewPass').value || '').trim();
+      if (newPass && newPass.length < 6) return showToast('New password must be >= 6 chars');
+
+      if (newPass) {
+        if (!v.email || !v.password) return showToast('Cannot rotate password: old credential missing');
+        const secApp = getSecondaryAuthApp();
+        try {
+          const c = await secApp.auth().signInWithEmailAndPassword(v.email, v.password);
+          await c.user.updatePassword(newPass);
+          await secApp.auth().signOut();
+          await fbReq(`/panel_owner_vault/${encodeURIComponent(uid)}`, 'PATCH', { password: newPass });
+        } catch (err) {
+          try { await secApp.auth().signOut(); } catch (x) {}
+          return showToast('Password update failed: ' + err.message);
+        }
+      }
+
+      await fbReq(`/panel_admins/${encodeURIComponent(uid)}/perms`, 'PUT', {
+        can_create: document.getElementById('weCreate').checked,
+        can_extend: document.getElementById('weExtend').checked,
+        can_reset_hwid: document.getElementById('weHwid').checked,
+        can_delete: document.getElementById('weDelete').checked,
+        can_lock_app: document.getElementById('weLock').checked
+      });
+      closeModal('workerEditModal');
+      showToast('Admin updated');
+      await refreshAll();
+    }
+
+    /* ==================== 7. SERVER CONTROL ==================== */
+    function renderServerPage() {
+      const pill = document.getElementById('srvLockPill');
+      const btn = document.getElementById('srvToggleLockBtn');
+      pill.textContent = clientLocked ? 'STOPPED' : 'RUNNING';
+      pill.className = `st-pill ${clientLocked ? 'st-expired' : 'st-active'}`;
+      btn.textContent = clientLocked ? '▶ RESUME APK ACCESS' : '🛑 STOP ENTIRE APK';
+      btn.className = `btn ${clientLocked ? 'btn-sky' : 'btn-danger'}`;
+
+      const vp = document.getElementById('srvVipPill');
+      const vb = document.getElementById('srvToggleVipBtn');
+      if (vp && vb) {
+        vp.textContent = vipsiteEnabled ? 'LINKED' : 'UNLINKED';
+        vp.className = `st-pill ${vipsiteEnabled ? 'st-active' : 'st-expired'}`;
+        vb.textContent = vipsiteEnabled ? '⛔ Unlink v1 (vipsite.in)' : '✅ Link v1 (vipsite.in)';
+      }
+      const rp = document.getElementById('srvRocketPill');
+      const rb = document.getElementById('srvToggleRocketBtn');
+      if (rp && rb) {
+        rp.textContent = rocketmodzEnabled ? 'LINKED' : 'UNLINKED';
+        rp.className = `st-pill ${rocketmodzEnabled ? 'st-active' : 'st-expired'}`;
+        rb.textContent = rocketmodzEnabled ? '⛔ Unlink v2 (rocketmodz-6def0)' : '✅ Link v2 (rocketmodz-6def0)';
+      }
+      const d4p = document.getElementById('srvDb4Pill');
+      const d4b = document.getElementById('srvToggleDb4Btn');
+      if (d4p && d4b) {
+        d4p.textContent = db4Enabled ? 'LINKED' : 'UNLINKED';
+        d4p.className = `st-pill ${db4Enabled ? 'st-active' : 'st-expired'}`;
+        d4b.textContent = db4Enabled ? '⛔ Unlink 4th DB Slot' : '✅ Link 4th DB Slot';
+      }
+      document.getElementById('srvLatencyPill').textContent = `${lastLatencyMs || 28} ms`;
+    }
+    async function toggleClientLock() {
+      if (!hasPerm('can_lock_app')) return showToast('Permission denied');
+      const next = !clientLocked;
+      await fbReq('/keys/panel_lock', 'PUT', next);
+      clientLocked = next;
+      updateGlobalBadges();
+      renderServerPage();
+      showToast(next ? 'APK STOPPED — Zero API requests allowed!' : 'APK Resumed');
+    }
+    async function toggleVipsiteBridge() {
+      if (!hasPerm('can_lock_app')) return showToast('Permission denied');
+      const next = !vipsiteEnabled;
+      await fbReq('/keys/vipsite_enabled', 'PUT', next);
+      vipsiteEnabled = next;
+      renderServerPage();
+      showToast(next ? 'v1 (newpanel.vipsite.in) LINKED' : 'v1 (newpanel.vipsite.in) UNLINKED');
+    }
+    async function toggleRocketBridge() {
+      if (!hasPerm('can_lock_app')) return showToast('Permission denied');
+      const next = !rocketmodzEnabled;
+      await fbReq('/keys/rocketmodz_enabled', 'PUT', next);
+      rocketmodzEnabled = next;
+      renderServerPage();
+      showToast(next ? 'v2 (rocketmodz-6def0) LINKED' : 'v2 (rocketmodz-6def0) UNLINKED');
+    }
+    async function toggleDb4Bridge() {
+      if (!hasPerm('can_lock_app')) return showToast('Permission denied');
+      const next = !db4Enabled;
+      await fbReq('/keys/db4_enabled', 'PUT', next);
+      db4Enabled = next;
+      renderServerPage();
+      showToast(next ? '4th DB Slot LINKED' : '4th DB Slot UNLINKED');
+    }
+    async function deleteExpired() {
+      if (!hasPerm('can_delete')) return showToast('Permission denied');
+      const nowSec = Math.floor(Date.now() / 1000);
+      const exp = Object.entries(keysCache).filter(([, v]) => getKeyStatus(v, nowSec) === 'expired').map(([k]) => k);
+      if (!exp.length) return showToast('No expired keys found');
+      if (!confirm(`Delete ${exp.length} expired keys permanently?`)) return;
+      for (const k of exp) await fbReq(`/keys/${encodeURIComponent(k)}`, 'DELETE');
+      showToast(`Cleaned ${exp.length} expired keys`);
+      await refreshAll();
+    }
+    function exportAllKeys(fmt) {
+      const entries = Object.entries(keysCache);
+      if (!entries.length) return showToast('No keys to export');
+      if (fmt === 'txt') {
+        copyText(entries.map(([k, v]) => v.username ? `User: ${v.username} | Key: ${k}` : k).join('\n'));
+      } else {
+        const blob = new Blob([JSON.stringify(keysCache, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `newpanel_keys_${Date.now()}.json`;
+        a.click();
+        showToast('Downloaded JSON backup');
+      }
+    }
+
+    /* ==================== 8. ACCOUNT & SECURITY ==================== */
+    let raStep = 0;
+    let raTimer = null;
+    const RA_STEPS = [
+      { msg: 'Sach mein saari keys delete karni hain?', sub: 'Confirmation 1/4: Isse sabhi keys remove ho jayengi. Galti se click hua hai toh Cancel daba de.' },
+      { msg: 'Phir se confirm kar — sach mein karu?', sub: 'Confirmation 2/4: Active, Unused aur Expired sabhi keys delete ho jayengi.' },
+      { msg: 'Aakhri chetavni — kya tu 100% sure hai?', sub: 'Confirmation 3/4: Delete hone ke baad keys recover nahi hongi (pehle Backup JSON download kar sakta hai).' },
+      { msg: 'FINAL CONFIRM: Abhi sab keys permanently delete karein?', sub: 'Confirmation 4/4: Confirm dabate hi saari keys turant remove ho jayengi!' }
+    ];
+
+    function startRemoveAllFlow() {
+      if (!hasPerm('can_delete')) return showToast('Permission denied');
+      raStep = 0;
+      document.getElementById('removeAllModal').classList.add('show');
+      renderRemoveAllStep();
+    }
+
+    function cancelRemoveAll() {
+      clearInterval(raTimer);
+      raTimer = null;
+      document.getElementById('removeAllModal').classList.remove('show');
+    }
+
+    function renderRemoveAllStep() {
+      clearInterval(raTimer);
+      const info = RA_STEPS[raStep];
+      document.getElementById('raStepNum').textContent = String(raStep + 1);
+      document.getElementById('raMsg').textContent = info.msg;
+      document.getElementById('raSub').textContent = info.sub;
+      for (let i = 1; i <= 4; i++) {
+        const d = document.getElementById('raDot' + i);
+        d.style.background = i <= (raStep + 1) ? 'rgba(239,68,68,0.28)' : 'rgba(31,182,255,0.08)';
+        d.style.color = i <= (raStep + 1) ? '#fca5a5' : '#7f97b8';
+      }
+      const btn = document.getElementById('raConfirmBtn');
+      let left = 3;
+      btn.disabled = true;
+      btn.textContent = `Wait ${left}s...`;
+      raTimer = setInterval(() => {
+        left--;
+        if (left > 0) {
+          btn.textContent = `Wait ${left}s...`;
+        } else {
+          clearInterval(raTimer);
+          raTimer = null;
+          btn.disabled = false;
+          btn.textContent = raStep < 3 ? `Confirm (${raStep + 1}/4)` : '☢ CONFIRM REMOVE ALL';
+        }
+      }, 1000);
+    }
+
+    async function advanceRemoveAllStep() {
+      if (raStep < 3) {
+        raStep++;
+        renderRemoveAllStep();
+        return;
+      }
+      cancelRemoveAll();
+      try {
+        if (sessionRole === 'owner') {
+          await fbReq('/keys', 'PUT', { panel_lock: clientLocked, vipsite_enabled: vipsiteEnabled, rocketmodz_enabled: rocketmodzEnabled, db4_enabled: db4Enabled });
+        } else {
+          for (const k of Object.keys(keysCache)) {
+            await fbReq(`/keys/${encodeURIComponent(k)}`, 'DELETE');
+          }
+        }
+        showToast('All Firebase keys removed!');
+        await refreshAll();
+      } catch (err) {
+        showToast('Remove failed: ' + err.message);
+      }
+    }
+
+    function renderSecurityPage() {
+      document.getElementById('secIdentity').value = currentUser ? `${sessionLabel} (${currentUser.email})` : 'Not signed in';
+      document.getElementById('secRolePill').textContent = sessionRole === 'owner' ? '👑 MAIN OWNER' : '🛡 ADMIN';
+      document.getElementById('secRolePill').className = `st-pill ${sessionRole === 'owner' ? 'st-ready' : 'st-active'}`;
+      document.getElementById('secWorkerPassCard').style.display = sessionRole === 'admin' ? 'block' : 'none';
+      const tags = Object.entries(sessionPerms).filter(([, v]) => v).map(([k]) => `<span class="w-tag">${k}</span>`);
+      document.getElementById('secPermsTags').innerHTML = tags.length ? tags.join('') : '<span class="w-tag">none</span>';
+    }
+
+    async function changeMyWorkerPassword() {
+      if (sessionRole !== 'admin' || !currentUser) return;
+      const np = (document.getElementById('myNewPass').value || '').trim();
+      if (np.length < 6) return showToast('Password must be >= 6 chars');
+      try {
+        await currentUser.updatePassword(np);
+        document.getElementById('myNewPass').value = '';
+        showToast('Password updated! Next login uses new password.');
+      } catch (err) {
+        showToast('Sign out and back in, then retry: ' + err.message);
+      }
+    }
+
+    ['loginWorkerUser', 'loginWorkerPass'].forEach(id => {
+      document.getElementById(id).addEventListener('keydown', e => {
+        if (e.key === 'Enter') loginWorker();
+      });
+    });
+  </script>
+</body>
+</html>
